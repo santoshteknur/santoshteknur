@@ -1,20 +1,25 @@
 # Hi, I’m Santosh Teknur
 
-**.NET developer · Azure · Applied AI**
+**C# · .NET · Azure · Angular · Python · Applied AI**
 
-I build applications with C# and .NET, from MVC and Windows desktop projects to web APIs. I’m now exploring how to make distributed services and AI workflows more reliable. Two questions drive my recent labs. Can a retry charge a customer twice? Can an AI assistant point to the policy behind its answer?
+I build APIs and applications with C# and .NET. I’m also working with Python and AI workflows, especially where a service needs to retry safely, cite its sources or wait for a human decision.
 
-## Engineering labs
+## Featured project · [Checkout replay](https://github.com/santoshteknur/dotnet-checkout-replay)
 
-These five labs pair open-source projects with 29 synthetic test cases. Each includes a diagram, a decision rule you can run locally with jq, and a guide to testing the scenario against the linked sample. The checks run offline and use no customer data.
+What happens if a shopper clicks Pay twice? The Angular client sends the same request key to an ASP.NET Core API. Replay the request to see the same simulated receipt, then change the amount to see a conflict. The test suite exercises 100 concurrent attempts against an in-memory ledger.
 
-| Lab | Question it tests |
-| --- | --- |
-| [Azure AI Search and C# · RAG](https://github.com/santoshteknur/azure-rag-evaluation) | Can an assistant cite the right source and abstain when a policy is silent? |
-| [Azure Service Bus · Notification delivery](https://github.com/santoshteknur/azure-servicebus-notification-lab) | What if the provider accepted a message but the acknowledgement was lost? |
-| [.NET eShop · Checkout retries](https://github.com/santoshteknur/dotnet-checkout-replay) | Does one logical checkout produce one order and one charge? |
-| [LangGraph · Human review](https://github.com/santoshteknur/langgraph-review-lab) | Can a workflow resume twice without issuing a second refund? |
-| [C# MCP · Tool contracts](https://github.com/santoshteknur/mcp-csharp-tool-contracts) | Can a client distinguish a useful result from an error containing text? |
+[Explore the C# API](https://github.com/santoshteknur/dotnet-checkout-replay/blob/main/Program.cs) · [Open the Angular client](https://github.com/santoshteknur/dotnet-checkout-replay/blob/main/main.ts) · [Build and HTTP tests](https://github.com/santoshteknur/dotnet-checkout-replay/actions)
+
+## Azure and AI projects
+
+| Project | Implementation | Source |
+| --- | --- | --- |
+| [Notification delivery](https://github.com/santoshteknur/azure-servicebus-notification-lab) | Azure Service Bus sender and receiver with retries, deduplication and dead-letter handling | [C#](https://github.com/santoshteknur/azure-servicebus-notification-lab/blob/main/Program.cs) |
+| [RAG evaluation](https://github.com/santoshteknur/azure-rag-evaluation) | Score answers and citations, test abstention and retrieve evidence locally or through Azure AI Search | [Python](https://github.com/santoshteknur/azure-rag-evaluation/blob/main/evaluate.py) |
+| [Human review](https://github.com/santoshteknur/langgraph-review-lab) | Pause a LangGraph workflow for approval and prevent duplicate simulated refunds with SQLite | [Python](https://github.com/santoshteknur/langgraph-review-lab/blob/main/review.py) |
+| [MCP tool server](https://github.com/santoshteknur/mcp-csharp-tool-contracts) | Expose a .NET tool over stdio that checks whether a result contains usable text | [C#](https://github.com/santoshteknur/mcp-csharp-tool-contracts/blob/main/Program.cs) |
+
+These examples use fictional data. Each repository includes tests, setup instructions and links to the open-source projects that informed the scenario.
 
 ## Selected application projects
 
