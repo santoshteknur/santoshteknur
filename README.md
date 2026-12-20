@@ -4,7 +4,21 @@
 
 I build .NET APIs and Angular applications. My recent projects explore two questions. What happens when a service processes the same request twice? How should an AI workflow respond when it lacks evidence or needs a human decision?
 
-[LinkedIn](https://www.linkedin.com/in/santosh-teknur-386783167/) · [Certificates](https://github.com/santoshteknur/Certificates) · [GitHub achievements](https://github.com/santoshteknur?tab=achievements)
+[LinkedIn](https://www.linkedin.com/in/santosh-teknur-386783167/) · [All credentials](https://github.com/santoshteknur/Certificates#santosh-teknur--credentials) · [GitHub achievements](https://github.com/santoshteknur?tab=achievements)
+
+## Certifications and badges
+
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/DCCFB7CE33A7B395?sharingId=7DF263706EAD318E"><img width="86" alt="Azure Solutions Architect Expert" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-expert-badge.svg" /></a>
+  <a href="https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/BE7BFBD81C905B3E?sharingId=7DF263706EAD318E"><img width="86" alt="SQL AI Developer Associate" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" /></a>
+  <a href="https://www.credly.com/badges/4e027a93-a7bc-450c-b7d2-9da530470cc9/linked_in_profile"><img width="86" alt="Python Essentials 1" src="https://images.credly.com/size/340x340/images/68c0b94d-f6ac-40b1-a0e0-921439eb092e/image.png" /></a>
+</p>
+
+<p align="center"><a href="https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/DCCFB7CE33A7B395?sharingId=7DF263706EAD318E">Azure Solutions Architect Expert</a> · <a href="https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/BE7BFBD81C905B3E?sharingId=7DF263706EAD318E">SQL AI Developer Associate</a> · <a href="https://www.credly.com/badges/4e027a93-a7bc-450c-b7d2-9da530470cc9/linked_in_profile">Python Essentials 1</a></p>
+
+**Also earned in 2026** · [Azure AI Cloud Developer Associate](https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/716415D3AA8BD455?sharingId=7DF263706EAD318E) · [Fabric Analytics Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/1FF18570DEFD7FEC?sharingId=7DF263706EAD318E) · [Azure Administrator Associate](https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/465D66C331D20E46?sharingId=7DF263706EAD318E) · [Azure Developer Associate](https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/F4E175A428E08C50?sharingId=7DF263706EAD318E)
+
+[Browse all 14 credentials and course records](https://github.com/santoshteknur/Certificates#santosh-teknur--credentials)
 
 ## [Checkout replay](https://github.com/santoshteknur/dotnet-checkout-replay)
 
