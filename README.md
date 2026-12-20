@@ -8,6 +8,8 @@ I build .NET APIs and Angular applications. My recent projects explore two quest
 
 ## Certifications and badges
 
+**[Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)](https://learn.microsoft.com/en-in/users/santoshteknur-1590/credentials/cf467f4f0cf744e2)** · Earned 20 December 2026
+
 <p align="center">
   <a href="https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/DCCFB7CE33A7B395?sharingId=7DF263706EAD318E"><img width="86" alt="Azure Solutions Architect Expert" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-expert-badge.svg" /></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/BE7BFBD81C905B3E?sharingId=7DF263706EAD318E"><img width="86" alt="SQL AI Developer Associate" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" /></a>
@@ -18,7 +20,14 @@ I build .NET APIs and Angular applications. My recent projects explore two quest
 
 **Also earned in 2026** · [Azure AI Cloud Developer Associate](https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/716415D3AA8BD455?sharingId=7DF263706EAD318E) · [Fabric Analytics Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/1FF18570DEFD7FEC?sharingId=7DF263706EAD318E) · [Azure Administrator Associate](https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/465D66C331D20E46?sharingId=7DF263706EAD318E) · [Azure Developer Associate](https://learn.microsoft.com/api/credentials/share/en-in/santoshteknur-2834/F4E175A428E08C50?sharingId=7DF263706EAD318E)
 
-[Browse all 14 credentials and course records](https://github.com/santoshteknur/Certificates#santosh-teknur--credentials)
+[Browse all 15 credentials and course records](https://github.com/santoshteknur/Certificates#santosh-teknur--credentials)
+
+## AI agent reliability
+
+- [Token budgets in C#](https://github.com/santoshteknur/dotnet-agent-budget) · Try a three-call simulation to see when an agent should stop, even if its last call cost less than expected.
+- [Tool traces in Python](https://github.com/santoshteknur/python-agent-trace-eval) · Audit a JSONL trace for skipped approvals, tool changes and duplicate executions.
+
+Both examples run locally without an API key.
 
 ## [Checkout replay](https://github.com/santoshteknur/dotnet-checkout-replay)
 
