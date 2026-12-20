@@ -37,4 +37,6 @@ I completed Wipro’s Forward Deployed Engineer learning journey, including hand
 
 [LinkedIn](https://www.linkedin.com/in/santosh-teknur-386783167/) · [Certificates](https://github.com/santoshteknur/Certificates) · [Badges](https://github.com/santoshteknur/Badge) · [All repositories](https://github.com/santoshteknur?tab=repositories)
 
-**GitHub activity** · [2024](https://github.com/santoshteknur?tab=overview&from=2024-01-01&to=2024-12-31) · [2025](https://github.com/santoshteknur?tab=overview&from=2025-01-01&to=2025-12-31) · [2026](https://github.com/santoshteknur?tab=overview&from=2026-01-01&to=2026-12-31)
+**GitHub activity** · [2019](https://github.com/santoshteknur?tab=overview&from=2019-01-01&to=2019-12-31) · [2020](https://github.com/santoshteknur?tab=overview&from=2020-01-01&to=2020-12-31) · [2021](https://github.com/santoshteknur?tab=overview&from=2021-01-01&to=2021-12-31) · [2022](https://github.com/santoshteknur?tab=overview&from=2022-01-01&to=2022-12-31) · [2023](https://github.com/santoshteknur?tab=overview&from=2023-01-01&to=2023-12-31) · [2024](https://github.com/santoshteknur?tab=overview&from=2024-01-01&to=2024-12-31) · [2025](https://github.com/santoshteknur?tab=overview&from=2025-01-01&to=2025-12-31) · [2026](https://github.com/santoshteknur?tab=overview&from=2026-01-01&to=2026-12-31)
+
+[Engineering references](https://github.com/santoshteknur/santoshteknur/blob/main/ENGINEERING-REFERENCES.md) · A reading guide to 96 external repositories covering .NET, Azure, Angular, Python and AI.
