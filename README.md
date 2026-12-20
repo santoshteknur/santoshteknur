@@ -1,5 +1,7 @@
 # Hi, I’m Santosh Teknur
 
+**[TechBeyond Engineering Hub](https://github.com/santoshteknur/techbeyond-engineering-hub)** · AI-assisted daily engineering lab automation (trial setup). [Workflow status](https://github.com/santoshteknur/techbeyond-engineering-hub/actions)
+
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
