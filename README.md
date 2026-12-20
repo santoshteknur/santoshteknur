@@ -1,5 +1,16 @@
 # Hi, I’m Santosh Teknur
 
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+<p align="center"><b>Reliable cloud applications · Agentic AI engineering · Architecture</b></p>
+
 **C# · .NET · Azure · Angular · Python · Applied AI**
 
 I build .NET APIs and Angular applications. My recent projects explore two questions. What happens when a service processes the same request twice? How should an AI workflow respond when it lacks evidence or needs a human decision?
