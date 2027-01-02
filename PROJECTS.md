@@ -1,0 +1,44 @@
+# Public projects
+
+Original repositories sorted by latest push. Forks are excluded.
+
+- [techbeyond-engineering-hub](https://github.com/santoshteknur/techbeyond-engineering-hub) · Python · 2027-01-02
+- [bounded-dead-letter-queue-simulation](https://github.com/santoshteknur/bounded-dead-letter-queue-simulation) · Resources · 2027-01-02
+- [fair-multi-tenant-work-scheduler](https://github.com/santoshteknur/fair-multi-tenant-work-scheduler) · Python · 2026-12-26
+- [lru-inference-result-cache](https://github.com/santoshteknur/lru-inference-result-cache) · Python · 2026-12-26
+- [idempotent-event-consumer](https://github.com/santoshteknur/idempotent-event-consumer) · Python · 2026-12-21
+- [sliding-window-api-rate-limiter](https://github.com/santoshteknur/sliding-window-api-rate-limiter) · Python · 2026-12-20
+- [python-agent-trace-eval](https://github.com/santoshteknur/python-agent-trace-eval) · Python · 2026-12-20
+- [dotnet-agent-budget](https://github.com/santoshteknur/dotnet-agent-budget) · C# · 2026-12-20
+- [Certificates](https://github.com/santoshteknur/Certificates) · Resources · 2026-12-20
+- [dotnet-checkout-replay](https://github.com/santoshteknur/dotnet-checkout-replay) · TypeScript · 2026-12-20
+- [langgraph-review-lab](https://github.com/santoshteknur/langgraph-review-lab) · Python · 2026-12-20
+- [azure-rag-evaluation](https://github.com/santoshteknur/azure-rag-evaluation) · Python · 2026-12-20
+- [attendance-.net](https://github.com/santoshteknur/attendance-.net) · HTML · 2026-12-20
+- [Upload-file-Project](https://github.com/santoshteknur/Upload-file-Project) · JavaScript · 2026-12-20
+- [HRM-backend-project-.Net](https://github.com/santoshteknur/HRM-backend-project-.Net) · CSS · 2026-12-20
+- [HRM-MVC-Project](https://github.com/santoshteknur/HRM-MVC-Project) · CSS · 2026-12-20
+- [MVC-Attendance-Project](https://github.com/santoshteknur/MVC-Attendance-Project) · HTML · 2026-12-20
+- [mcp-csharp-tool-contracts](https://github.com/santoshteknur/mcp-csharp-tool-contracts) · C# · 2026-12-19
+- [azure-servicebus-notification-lab](https://github.com/santoshteknur/azure-servicebus-notification-lab) · C# · 2026-12-19
+- [Angular](https://github.com/santoshteknur/Angular) · HTML · 2025-07-13
+- [Domain-Driven-Design-](https://github.com/santoshteknur/Domain-Driven-Design-) · C# · 2025-02-22
+- [angular-charts](https://github.com/santoshteknur/angular-charts) · TypeScript · 2025-02-21
+- [Dotnet\_Web\_Api\_Core\_8](https://github.com/santoshteknur/Dotnet_Web_Api_Core_8) · C# · 2025-01-18
+- [Gold\_Receipt-\_WPF](https://github.com/santoshteknur/Gold_Receipt-_WPF) · C# · 2025-01-18
+- [ASP.Net-Core-6](https://github.com/santoshteknur/ASP.Net-Core-6) · C# · 2023-12-12
+- [DSA-Practice](https://github.com/santoshteknur/DSA-Practice) · C++ · 2023-12-09
+- [Data-structures-and-Algorithms](https://github.com/santoshteknur/Data-structures-and-Algorithms) · C++ · 2023-11-27
+- [Badge](https://github.com/santoshteknur/Badge) · Resources · 2023-11-27
+- [HRM](https://github.com/santoshteknur/HRM) · HTML · 2023-09-03
+- [Hospital-LoginRegistration-Angular](https://github.com/santoshteknur/Hospital-LoginRegistration-Angular) · TypeScript · 2023-09-03
+- [c-training](https://github.com/santoshteknur/c-training) · Resources · 2021-09-27
+- [hrm-project](https://github.com/santoshteknur/hrm-project) · HTML · 2021-08-09
+- [visit-site-home-page](https://github.com/santoshteknur/visit-site-home-page) · CSS · 2021-08-09
+- [Resume-site](https://github.com/santoshteknur/Resume-site) · HTML · 2021-08-09
+- [My-Certificates](https://github.com/santoshteknur/My-Certificates) · HTML · 2020-09-16
+- [Animated-Studio](https://github.com/santoshteknur/Animated-Studio) · CSS · 2020-07-26
+- [RealPhone](https://github.com/santoshteknur/RealPhone) · HTML · 2020-07-25
+- [Daily](https://github.com/santoshteknur/Daily) · HTML · 2020-07-24
+- [Mera-bhart](https://github.com/santoshteknur/Mera-bhart) · CSS · 2020-07-24
+- [Assign](https://github.com/santoshteknur/Assign) · Java · 2020-05-31
