@@ -35,7 +35,7 @@ FOUNDRY = {
     "azure-search-documents": "Index documents for Azure AI Search and RAG",
     "azure-identity": "Authenticate Azure workloads without embedded keys",
     "microsoft/agent-framework": "Build AI agents in .NET and Python",
-    "Azure/azure-dev": "Deploy apps with the Azure Developer CLI",
+    "Azure/azure-dev": "Deploy apps with Azure Developer CLI and its extensions",
     "Azure/azure-functions-core-tools": "Run Azure Functions locally",
     "Azure/azure-functions-dotnet-worker": "Build isolated .NET Azure Functions",
 }
@@ -47,7 +47,7 @@ LLMS = {
     "googleapis/python-genai": "Use Gemini and Vertex AI from Python",
     "huggingface/transformers": "Load and fine-tune transformer models",
     "vllm-project/vllm": "Serve language models on GPUs",
-    "langchain-ai/langgraph": "Build stateful agent workflows",
+    "langgraph": "Build stateful agent workflows",
     "qdrant/qdrant": "Search embeddings for RAG",
     "modelcontextprotocol/csharp-sdk": "Connect C# apps to MCP tools",
 }
@@ -67,7 +67,7 @@ START, END = "<!-- upstream starts -->", "<!-- upstream ends -->"
 def fetch(repo):
     try:
         if "/" not in repo:
-            # A package feed isolates this SDK from unrelated Azure monorepo tags.
+            # A package feed isolates each package from unrelated monorepo tags.
             with urlopen(f"https://pypi.org/pypi/{repo}/json", timeout=12) as res:
                 package = json.load(res)
             versions = [(tuple(map(int, v.split("."))), v) for v, files in package["releases"].items()
