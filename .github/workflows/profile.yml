@@ -10,7 +10,7 @@ on:
         default: true
   push:
     branches: [main]
-    paths: ['refresh.py', 'notebook.py', 'notes.json', 'notebook.html', '.github/workflows/profile.yml', 'README.md']
+    paths: ['refresh.py', 'notebook.py', 'check_site.py', 'notes.json', 'notebook.html', '.github/workflows/profile.yml', 'README.md']
 permissions:
   contents: read
 concurrency:
@@ -39,6 +39,9 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" != "schedule" ] || ! git diff --quiet -- lab-notes.json || [ "$(date -u +%H)" = 03 ]; then
             echo "deploy=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: Verify mobile and desktop notebook navigation
+        if: steps.generate.outputs.deploy == 'true'
+        run: python3 check_site.py
       - name: Publish only changed indexes
         run: |
           git add README.md PROJECTS.md TIL.md releases.md releases.json lab-notes.json
@@ -47,7 +50,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Refresh releases, articles and engineering notes'
           git push origin HEAD:main
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5.0.1
         if: steps.generate.outputs.deploy == 'true'
         with:
           path: _site
@@ -62,5 +65,25 @@ jobs:
       name: github-pages
       url: ${{ steps.publish.outputs.page_url }}
     steps:
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5.0.1
         id: publish
+
+      - name: Confirm public notebook and RSS
+        run: |
+          python3 - <<'PY'
+          from urllib.request import urlopen
+          from xml.etree import ElementTree as ET
+          import time
+          url = 'https://santoshteknur.github.io/santoshteknur/'
+          for attempt in range(5):
+              try:
+                  with urlopen(url, timeout=15) as page, urlopen(url+'feed.xml',timeout=15) as feed:
+                      assert b'Today I Learned' in page.read()
+                      entries = ET.fromstring(feed.read()).findall('./channel/item')
+                      assert len(entries) >= 6
+                      print('Live notes:', len(entries))
+                      break
+              except (OSError, ET.ParseError, AssertionError):
+                  if attempt == 4: raise
+                  time.sleep(6)
+          PY
