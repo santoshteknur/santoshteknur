@@ -1,0 +1,122 @@
+[
+  [
+    "Interview Prep",
+    "What is the difference between an interface and an abstract class?",
+    "An interface describes a contract; an abstract class can share state and implementation. In C#, try an IPaymentProcessor contract and an abstract processor with shared validation. When would composition be preferable?",
+    "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/interfaces",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "Learning",
+    "Handle transient HTTP failures with resilience policies",
+    "Learn retry and timeout configuration; simulate a 503 and verify the attempt budget. Avoid retrying writes without idempotency.",
+    "https://learn.microsoft.com/en-us/dotnet/core/resilience/http-resilience",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "C# Programs",
+    "Count repeated characters in C#",
+    "Try a Dictionary<char,int> loop, then GroupBy: var counts = text.GroupBy(c => c).ToDictionary(g => g.Key, g => g.Count()); Evaluate empty strings and case sensitivity. Both approaches take linear expected time.",
+    "https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.groupby",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "Videos & Tutorials",
+    "Azure architecture and platform videos",
+    "Pick a video on an Azure service and reproduce the architecture diagram locally. Verify pricing before creating resources.",
+    "https://www.youtube.com/@MicrosoftAzure",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "Career Roadmaps",
+    "Backend .NET roadmap checkpoint",
+    "Build an API, persistence and authorization flow; then add logging, reliability and deployment. Use the documentation as a checklist and practice each step in one project.",
+    "https://learn.microsoft.com/en-us/aspnet/core/",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "System Design",
+    "Keep read models separate from write models",
+    "Sketch command and query paths. Decide how to handle delayed visibility after a write.",
+    "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "Free Alternatives",
+    "Explore a local alternative to cloud photo storage",
+    "Immich can organize a personal photo library. Self-hosting requires disk capacity, backups and maintenance.",
+    "https://github.com/immich-app/immich",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "Tech Radar",
+    "CPython security vulnerability reports in 2026",
+    "Python · Source published 2027-01-02. Read the original announcement for availability, compatibility and prerequisites.",
+    "https://blog.python.org/2027/01/psrt-in-2026/",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "Tech Radar",
+    "Modernising speed.python.org",
+    "Python · Source published 2026-12-27. Read the original announcement for availability, compatibility and prerequisites.",
+    "https://blog.python.org/2026/12/spe-refresh/",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "AI & MCP",
+    "The latest AI news we announced in December 2026",
+    "Google AI · Source published 2026-12-29. Read the original announcement for availability, compatibility and prerequisites.",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "AI & MCP",
+    "60 of our biggest announcements in 2026",
+    "Google AI · Source published 2026-12-29. Read the original announcement for availability, compatibility and prerequisites.",
+    "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "Article recommendations",
+    "6 ways to stick to your 2027 resolutions with Search",
+    "Recommended technical reading. Google AI · Source published 2026-12-28. Read the original announcement for availability, compatibility and prerequisites.",
+    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "GitHub Discovery",
+    "openai/openai-python v3.77.0",
+    "Call OpenAI models from Python. Stable release published 2026-12-31; open the maintainer's notes for changes.",
+    "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "GitHub Discovery",
+    "aws/aws-cdk v2.280.1",
+    "Define AWS infrastructure in code. Stable release published 2026-12-30; open the maintainer's notes for changes.",
+    "https://github.com/aws/aws-cdk/releases/tag/v2.280.1",
+    "2027-01-03",
+    "00:33"
+  ],
+  [
+    "GitHub Discovery",
+    "pulumi/pulumi v3.284.0",
+    "Manage cloud resources in C# or Python. Stable release published 2026-12-30; open the maintainer's notes for changes.",
+    "https://github.com/pulumi/pulumi/releases/tag/v3.284.0",
+    "2027-01-03",
+    "00:33"
+  ]
+]
