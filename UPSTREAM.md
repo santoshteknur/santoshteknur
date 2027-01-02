@@ -1,6 +1,46 @@
 # Open-source releases I follow
 
-Stable releases from other teams, checked hourly on GitHub. Each link opens the maintainer’s release notes. If a check fails, the previous release stays visible.
+Stable releases from GitHub and PyPI, checked hourly. If a source is unavailable, its last verified release stays visible.
+
+## Foundry and Azure AI
+
+| Project and release notes | Use it to | Published (UTC) |
+|---|---|---|
+| [Azure/azure-dev azd-ext-azure-ai-agents_1.5.0](https://github.com/Azure/azure-dev/releases/tag/azd-ext-azure-ai-agents_1.5.0) | Deploy apps with the Azure Developer CLI | 2026-12-24 |
+| [microsoft/agent-framework python-1.29.0](https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0) | Build AI agents in .NET and Python | 2026-12-18 |
+| [azure-ai-projects 2.12.1](https://pypi.org/project/azure-ai-projects/2.12.1/) | Connect Python apps to Microsoft Foundry projects | 2026-12-16 |
+| [azure-identity 1.27.1](https://pypi.org/project/azure-identity/1.27.1/) | Authenticate Azure workloads without embedded keys | 2026-12-01 |
+| [Azure/azure-functions-core-tools 4.17.0](https://github.com/Azure/azure-functions-core-tools/releases/tag/4.17.0) | Run Azure Functions locally | 2026-11-20 |
+| [microsoft/foundry-local v2.5.0](https://github.com/microsoft/foundry-local/releases/tag/v2.5.0) | Run Foundry models locally | 2026-11-17 |
+| [Azure/azure-functions-dotnet-worker msbuild-sdk-v1.1.0](https://github.com/Azure/azure-functions-dotnet-worker/releases/tag/msbuild-sdk-v1.1.0) | Build isolated .NET Azure Functions | 2026-11-16 |
+| [azure-ai-evaluation 1.18.12](https://pypi.org/project/azure-ai-evaluation/1.18.12/) | Evaluate AI responses and retrieval quality | 2026-11-12 |
+| [azure-search-documents 12.1.0](https://pypi.org/project/azure-search-documents/12.1.0/) | Index documents for Azure AI Search and RAG | 2026-11-11 |
+
+## LLMs and agents
+
+| Project and release notes | Use it to | Published (UTC) |
+|---|---|---|
+| [openai/openai-python v3.77.0](https://github.com/openai/openai-python/releases/tag/v3.77.0) | Call OpenAI models from Python | 2026-12-30 |
+| [vllm-project/vllm v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) | Serve language models on GPUs | 2026-12-25 |
+| [openai/openai-agents-python v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) | Build agent workflows and trace tool calls | 2026-12-24 |
+| [anthropics/anthropic-sdk-python v2.25.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0) | Integrate Claude into Python apps | 2026-12-22 |
+| [qdrant/qdrant v1.21.0](https://github.com/qdrant/qdrant/releases/tag/v1.21.0) | Search embeddings for RAG | 2026-12-21 |
+| [googleapis/python-genai v3.12.0](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) | Use Gemini and Vertex AI from Python | 2026-12-18 |
+| [modelcontextprotocol/csharp-sdk v2.5.0](https://github.com/modelcontextprotocol/csharp-sdk/releases/tag/v2.5.0) | Connect C# apps to MCP tools | 2026-12-18 |
+| [huggingface/transformers v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) | Load and fine-tune transformer models | 2026-12-11 |
+| [openai/openai-dotnet OpenAI_2.15.0](https://github.com/openai/openai-dotnet/releases/tag/OpenAI_2.15.0) | Call OpenAI models from C# | 2026-11-05 |
+
+## Cloud infrastructure
+
+| Project and release notes | Use it to | Published (UTC) |
+|---|---|---|
+| [aws/aws-cdk v2.280.1](https://github.com/aws/aws-cdk/releases/tag/v2.280.1) | Define AWS infrastructure in code | 2026-12-30 |
+| [pulumi/pulumi v3.284.0](https://github.com/pulumi/pulumi/releases/tag/v3.284.0) | Manage cloud resources in C# or Python | 2026-12-30 |
+| [kubernetes/kubernetes v1.38.0](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0) | Orchestrate container workloads | 2026-12-16 |
+| [helm/helm v4.3.3](https://github.com/helm/helm/releases/tag/v4.3.3) | Package Kubernetes deployments | 2026-12-06 |
+| [hashicorp/terraform v1.17.3](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) | Provision infrastructure across cloud providers | 2026-12-02 |
+
+## Other projects
 
 | Project and release notes | Use it to | Published (UTC) |
 |---|---|---|

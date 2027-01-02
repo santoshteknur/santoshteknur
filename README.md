@@ -59,15 +59,15 @@ I build tools for .NET and AI, including [Agent Budget](https://github.com/santo
 <!-- upstream starts -->
 ## Open-source releases I follow
 
-Stable releases from other teams, checked hourly on GitHub.
+Stable releases from GitHub and PyPI, checked hourly.
 
 | Project and release notes | Use it to | Published (UTC) |
 |---|---|---|
+| [openai/openai-python v3.77.0](https://github.com/openai/openai-python/releases/tag/v3.77.0) | Call OpenAI models from Python | 2026-12-30 |
+| [aws/aws-cdk v2.280.1](https://github.com/aws/aws-cdk/releases/tag/v2.280.1) | Define AWS infrastructure in code | 2026-12-30 |
+| [pulumi/pulumi v3.284.0](https://github.com/pulumi/pulumi/releases/tag/v3.284.0) | Manage cloud resources in C# or Python | 2026-12-30 |
 | [home-assistant/core 2026.12.4](https://github.com/home-assistant/core/releases/tag/2026.12.4) | Automate smart home devices | 2026-12-28 |
-| [ollama/ollama v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) | Run language models locally | 2026-12-24 |
-| [immich-app/immich v4.0.1](https://github.com/immich-app/immich/releases/tag/v4.0.1) | Back up photos on your own server | 2026-12-21 |
-| [open-webui/open-webui v0.14.3](https://github.com/open-webui/open-webui/releases/tag/v0.14.3) | Chat with models in a browser | 2026-12-18 |
-| [microsoft/playwright v1.66.1](https://github.com/microsoft/playwright/releases/tag/v1.66.1) | Test browser workflows | 2026-12-18 |
+| [vllm-project/vllm v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) | Serve language models on GPUs | 2026-12-25 |
 
-[See all tracked projects](UPSTREAM.md)
+[Foundry and Azure AI](UPSTREAM.md#foundry-and-azure-ai) · [LLMs and agents](UPSTREAM.md#llms-and-agents) · [Cloud](UPSTREAM.md#cloud-infrastructure) · [All projects](UPSTREAM.md)
 <!-- upstream ends -->
