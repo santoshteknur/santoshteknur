@@ -22,11 +22,15 @@ I build tools for .NET and AI, including [Agent Budget](https://github.com/santo
 <!-- articles -->
 [When parallel requests still feel slow](https://techonweekends.pages.dev/week-2027-01-02.html)
 
-[Keep private files out of Azure AI answers](https://techonweekends.pages.dev/week-2026-12-28.html)
+[Why does Azure OpenAI return 429 below quota?](https://techonweekends.pages.dev/azure-openai-429.html)
 
-[How a circuit breaker protects a queue](https://techonweekends.pages.dev/week-2026-12-26.html)
+[Why does Task.WhenAll fail with EF Core?](https://techonweekends.pages.dev/ef-parallel-queries.html)
 
-[Four tests passed. Why did the worker send a fourth notification?](https://techonweekends.pages.dev/week-2026-12-21.html)
+[What if a PDF gives your AI agent orders?](https://techonweekends.pages.dev/foundry-document-instructions.html)
+
+[Why did a LEFT JOIN drop customers?](https://techonweekends.pages.dev/sql-left-join-filter.html)
+
+[Why did two workers process the same message?](https://techonweekends.pages.dev/service-bus-lock.html)
 <!-- /articles -->
 
 [Tech on Weekends](https://techonweekends.pages.dev/)
