@@ -54,6 +54,8 @@ I build tools for .NET and AI, including [Agent Budget](https://github.com/santo
 </td></tr></table>
 <!-- portfolio ends -->
 
+**Daily pick** · [Keep slow exports from blocking checkout](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) · 2027-01-02 · [Tech on Weekends](https://techonweekends.pages.dev/)
+
 **Latest project** · [Bounded dead-letter queue simulation ↗](https://github.com/santoshteknur/bounded-dead-letter-queue-simulation)
 
 [All projects](PROJECTS.md) · [Weekly labs](https://github.com/santoshteknur/techbeyond-engineering-hub/blob/main/LABS.md) · [LinkedIn](https://www.linkedin.com/in/santosh-teknur/) · [Certifications](https://github.com/santoshteknur/Certificates)
