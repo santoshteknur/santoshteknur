@@ -1,5 +1,13 @@
 [
   [
+    "Learning Resources",
+    "QR scanning, photo effects, and live filters in CameraView v9",
+    ".NET · Published 2026-12-21. Check the required SDK version. Reproduce one example in a temporary project and record what changed.",
+    "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
+    "2027-01-03",
+    "00:43"
+  ],
+  [
     "System Design",
     "Keep slow exports from blocking checkout",
     "An export backlog can occupy every worker before a checkout request arrives. Give exports and checkout separate concurrency limits. Try slowing exports by ten seconds and measure checkout latency and queue depth. Dedicated capacity protects checkout but can sit idle when demand shifts.",

@@ -54,7 +54,7 @@ I build tools for .NET and AI, including [Agent Budget](https://github.com/santo
 
 **Website updates** · 12 sections updated on 2027-01-03 · [Explore Tech on Weekends](https://techonweekends.pages.dev/#history)
 
-**Daily pick** · [Keep slow exports from blocking checkout](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) · 2027-01-02 · [Tech on Weekends](https://techonweekends.pages.dev/)
+**Daily pick** · [QR scanning, photo effects, and live filters in CameraView v9](https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/) · 2027-01-03 · [Tech on Weekends](https://techonweekends.pages.dev/)
 
 **Latest project** · [Bounded dead-letter queue simulation ↗](https://github.com/santoshteknur/bounded-dead-letter-queue-simulation)
 
