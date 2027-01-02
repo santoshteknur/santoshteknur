@@ -6,7 +6,7 @@ Stable releases from GitHub and PyPI, checked hourly. If a source is unavailable
 
 | Project and release notes | Use it to | Published (UTC) |
 |---|---|---|
-| [Azure/azure-dev azd-ext-azure-ai-agents_1.5.0](https://github.com/Azure/azure-dev/releases/tag/azd-ext-azure-ai-agents_1.5.0) | Deploy apps with the Azure Developer CLI | 2026-12-24 |
+| [Azure/azure-dev azd-ext-azure-ai-agents_1.5.0](https://github.com/Azure/azure-dev/releases/tag/azd-ext-azure-ai-agents_1.5.0) | Deploy apps with Azure Developer CLI and its extensions | 2026-12-24 |
 | [microsoft/agent-framework python-1.29.0](https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0) | Build AI agents in .NET and Python | 2026-12-18 |
 | [azure-ai-projects 2.12.1](https://pypi.org/project/azure-ai-projects/2.12.1/) | Connect Python apps to Microsoft Foundry projects | 2026-12-16 |
 | [azure-identity 1.27.1](https://pypi.org/project/azure-identity/1.27.1/) | Authenticate Azure workloads without embedded keys | 2026-12-01 |
@@ -23,6 +23,7 @@ Stable releases from GitHub and PyPI, checked hourly. If a source is unavailable
 | [openai/openai-python v3.77.0](https://github.com/openai/openai-python/releases/tag/v3.77.0) | Call OpenAI models from Python | 2026-12-30 |
 | [vllm-project/vllm v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) | Serve language models on GPUs | 2026-12-25 |
 | [openai/openai-agents-python v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) | Build agent workflows and trace tool calls | 2026-12-24 |
+| [langgraph 1.3.6](https://pypi.org/project/langgraph/1.3.6/) | Build stateful agent workflows | 2026-12-22 |
 | [anthropics/anthropic-sdk-python v2.25.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0) | Integrate Claude into Python apps | 2026-12-22 |
 | [qdrant/qdrant v1.21.0](https://github.com/qdrant/qdrant/releases/tag/v1.21.0) | Search embeddings for RAG | 2026-12-21 |
 | [googleapis/python-genai v3.12.0](https://github.com/googleapis/python-genai/releases/tag/v3.12.0) | Use Gemini and Vertex AI from Python | 2026-12-18 |
