@@ -1,0 +1,44 @@
+[
+  {
+    "id":"reserve-before-dispatch","date":"2027-01-02","topic":".NET",
+    "title":"Reserve tokens before parallel calls",
+    "text":"Two workers see 400 tokens available. Each wants 300. If both check the balance and dispatch independently, the combined estimate is 600. Put the check and reservation inside the same lock, then release the lock before calling the model.",
+    "example":"With a 300-token reservation and 180 tokens used, settling the call returns 120 tokens to the pool. Multiple processes need a shared ledger.",
+    "source":"dotnet-agent-budget"
+  },
+  {
+    "id":"empty-mcp","date":"2027-01-02","topic":"MCP",
+    "title":"An MCP success can still have no text",
+    "text":"A tool can return a valid image or an empty text block. A text-only client needs to check for a nonblank text value before rendering a reply. Check the error flag first so that a diagnostic cannot pass as an answer.",
+    "example":"A result with one image and one blank string should produce a clear fallback message. If a later block contains usable text, display that instead.",
+    "source":"mcp-csharp-tool-contracts"
+  },
+  {
+    "id":"rag-abstention","date":"2027-01-02","topic":"Retrieval",
+    "title":"Score unanswered questions in RAG",
+    "text":"A retrieval system can look accurate when every question has a known answer. Add an unanswerable question alongside a supported one, and check the evidence as well as the words in the response.",
+    "example":"The travel policy mentions a receipt threshold but gives no hotel cap. A good response to the hotel question leaves the answer and citation empty. Returning the receipt threshold would be a confident mistake.",
+    "source":"azure-rag-evaluation"
+  },
+  {
+    "id":"bounded-retries","date":"2027-01-02","topic":"Queues",
+    "title":"Count attempts and retries separately",
+    "text":"A limit of three total attempts allows one initial delivery and two retries. A worker that treats the same value as a retry count will make a fourth request.",
+    "example":"For an item that fails twice, attempt three succeeds. An item that fails three times moves to the dead-letter queue. Track the attempt number with the message.",
+    "source":"bounded-dead-letter-queue-simulation"
+  },
+  {
+    "id":"lru-hit","date":"2027-01-02","topic":"Caching",
+    "title":"A cache hit changes the next eviction",
+    "text":"An insertion-ordered map remembers when an entry was created. A least-recently-used cache must also record when an existing entry is read.",
+    "example":"A two-slot cache sees A, B, A, C. Reading A again moves it to the recent end. Inserting C evicts B, leaving A and C. Without that move the cache evicts A.",
+    "source":"lru-inference-result-cache"
+  },
+  {
+    "id":"repeat-events","date":"2027-01-02","topic":"Events",
+    "title":"Deduplicate events by identity",
+    "text":"Two customers can buy the same item. Deduplicating by the product name would erase a legitimate sale. Use a stable event ID that stays the same across retries.",
+    "example":"Deliver event A twice and event B once for the same product. Count two purchases. A process-local set forgets IDs on restart, so durable consumers need persistent deduplication.",
+    "source":"idempotent-event-consumer"
+  }
+]

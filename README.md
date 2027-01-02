@@ -1,40 +1,21 @@
-![Santosh Teknur — C#, .NET, Azure and AI](./assets/signature.webp)
-
-**[Tech on Weekends ↗](https://techonweekends.pages.dev/)** · Weekly articles and practical code.
-
-**Latest project** · [Bounded dead-letter queue simulation ↗](https://github.com/santoshteknur/bounded-dead-letter-queue-simulation)
-
-[LinkedIn](https://www.linkedin.com/in/santosh-teknur/) · [Certifications](https://github.com/santoshteknur/Certificates)
+I build tools for .NET and AI, including [Agent Budget](https://github.com/santoshteknur/dotnet-agent-budget) and [MCP Contracts](https://github.com/santoshteknur/mcp-csharp-tool-contracts). I write about C#, Azure and software design at [Tech on Weekends](https://techonweekends.pages.dev/).
 
 <!-- portfolio starts -->
-
-### Installable tools
-
-| Package | What it does | GitHub release | Downloads | Stars |
-|---|---|---|---|---|
-| [Agent Budget · .NET](https://github.com/santoshteknur/dotnet-agent-budget) | Share a token limit across concurrent AI calls. | [![Latest release](https://img.shields.io/github/v/release/santoshteknur/dotnet-agent-budget)](https://github.com/santoshteknur/dotnet-agent-budget/releases/latest) | [![Release downloads](https://img.shields.io/github/downloads/santoshteknur/dotnet-agent-budget/total)](https://github.com/santoshteknur/dotnet-agent-budget/releases) | [![Stars](https://img.shields.io/github/stars/santoshteknur/dotnet-agent-budget?style=flat)](https://github.com/santoshteknur/dotnet-agent-budget/stargazers) |
-| [MCP Contracts · .NET](https://github.com/santoshteknur/mcp-csharp-tool-contracts) | Check whether an MCP result contains displayable text. | [![Latest release](https://img.shields.io/github/v/release/santoshteknur/mcp-csharp-tool-contracts)](https://github.com/santoshteknur/mcp-csharp-tool-contracts/releases/latest) | [![Release downloads](https://img.shields.io/github/downloads/santoshteknur/mcp-csharp-tool-contracts/total)](https://github.com/santoshteknur/mcp-csharp-tool-contracts/releases) | [![Stars](https://img.shields.io/github/stars/santoshteknur/mcp-csharp-tool-contracts?style=flat)](https://github.com/santoshteknur/mcp-csharp-tool-contracts/stargazers) |
-| [RAG Evaluator · Python](https://github.com/santoshteknur/azure-rag-evaluation) | Check answers and citations against local policy examples. | [![Latest release](https://img.shields.io/github/v/release/santoshteknur/azure-rag-evaluation)](https://github.com/santoshteknur/azure-rag-evaluation/releases/latest) | [![Release downloads](https://img.shields.io/github/downloads/santoshteknur/azure-rag-evaluation/total)](https://github.com/santoshteknur/azure-rag-evaluation/releases) | [![Stars](https://img.shields.io/github/stars/santoshteknur/azure-rag-evaluation?style=flat)](https://github.com/santoshteknur/azure-rag-evaluation/stargazers) |
-
 <table><tr><td valign="top" width="33%">
 
-### Recent projects
+### Recent releases
 
-[mcp-csharp-tool-contracts](https://github.com/santoshteknur/mcp-csharp-tool-contracts) · C#
+[RAG Evaluator v0.1.5](https://github.com/santoshteknur/azure-rag-evaluation/releases/tag/v0.1.5) · 2027-01-02
 
-[azure-rag-evaluation](https://github.com/santoshteknur/azure-rag-evaluation) · Python
+[MCP Contracts v0.1.4](https://github.com/santoshteknur/mcp-csharp-tool-contracts/releases/tag/v0.1.4) · 2027-01-02
 
-[dotnet-agent-budget](https://github.com/santoshteknur/dotnet-agent-budget) · C#
+[Agent Budget v0.1.3](https://github.com/santoshteknur/dotnet-agent-budget/releases/tag/v0.1.3) · 2027-01-02
 
-[python-agent-trace-eval](https://github.com/santoshteknur/python-agent-trace-eval) · Python
-
-[dotnet-checkout-replay](https://github.com/santoshteknur/dotnet-checkout-replay) · TypeScript
-
-[All projects](PROJECTS.md)
+[All releases](releases.md)
 
 </td><td valign="top" width="33%">
 
-### Tech on Weekends
+### On my blog
 
 <!-- articles -->
 [When parallel requests still feel slow](https://techonweekends.pages.dev/week-2027-01-02.html)
@@ -48,23 +29,29 @@
 [Why did a LEFT JOIN drop customers?](https://techonweekends.pages.dev/sql-left-join-filter.html)
 <!-- /articles -->
 
-[More articles](https://techonweekends.pages.dev/)
+[Tech on Weekends](https://techonweekends.pages.dev/)
 
 </td><td valign="top" width="33%">
 
-### Weekly labs
+### Today I Learned
 
-[Bounded dead-letter queue simulation](https://github.com/santoshteknur/techbeyond-engineering-hub/tree/main/labs/2027-01-02) · 2027-01-02
+[Reserve tokens before parallel calls](https://santoshteknur.github.io/santoshteknur/#reserve-before-dispatch) · 2027-01-02
 
-[Fair multi-tenant work scheduler](https://github.com/santoshteknur/techbeyond-engineering-hub/tree/main/labs/2026-12-27) · 2026-12-27
+[An MCP success can still have no text](https://santoshteknur.github.io/santoshteknur/#empty-mcp) · 2027-01-02
 
-[LRU inference result cache](https://github.com/santoshteknur/techbeyond-engineering-hub/tree/main/labs/2026-12-26) · 2026-12-26
+[Score unanswered questions in RAG](https://santoshteknur.github.io/santoshteknur/#rag-abstention) · 2027-01-02
 
-[Idempotent event consumer](https://github.com/santoshteknur/techbeyond-engineering-hub/tree/main/labs/2026-12-21) · 2026-12-21
+[Count attempts and retries separately](https://santoshteknur.github.io/santoshteknur/#bounded-retries) · 2027-01-02
 
-[Sliding-window API rate limiter](https://github.com/santoshteknur/techbeyond-engineering-hub/tree/main/labs/2026-12-20) · 2026-12-20
+[A cache hit changes the next eviction](https://santoshteknur.github.io/santoshteknur/#lru-hit) · 2027-01-02
 
-[AI-assisted lab archive](https://github.com/santoshteknur/techbeyond-engineering-hub/blob/main/LABS.md)
+[Deduplicate events by identity](https://santoshteknur.github.io/santoshteknur/#repeat-events) · 2027-01-02
+
+[Search all notes](https://santoshteknur.github.io/santoshteknur/)
 
 </td></tr></table>
 <!-- portfolio ends -->
+
+**Latest project** · [Bounded dead-letter queue simulation ↗](https://github.com/santoshteknur/bounded-dead-letter-queue-simulation)
+
+[All projects](PROJECTS.md) · [Weekly labs](https://github.com/santoshteknur/techbeyond-engineering-hub/blob/main/LABS.md) · [LinkedIn](https://www.linkedin.com/in/santosh-teknur/) · [Certifications](https://github.com/santoshteknur/Certificates)

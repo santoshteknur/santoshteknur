@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Today I Learned · Santosh Teknur</title>
+<meta name="description" content="Short engineering notes with worked examples on .NET, AI, caching and asynchronous systems.">
+<link rel="alternate" type="application/rss+xml" title="Engineering notes" href="feed.xml">
+<style>
+:root{color-scheme:light dark;--paper:#fbfaf6;--ink:#182e2d;--muted:#536965;--line:#cedad3;--accent:#006a5b;--wash:#edf3ed;--focus:#b34918}
+@media(prefers-color-scheme:dark){:root{--paper:#12201f;--ink:#edf6ee;--muted:#b2c4c1;--line:#38524e;--accent:#89e1c6;--wash:#1e322e;--focus:#ffa778}}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:17px/1.65 system-ui,sans-serif;margin:0 auto;padding:0 24px 4rem;max-width:860px}
+nav,header,.filters{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+nav{padding:23px 0;border-bottom:1px solid var(--line);font-size:14px}
+nav strong{margin-right:auto}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:4px}
+h1,h2{font-family:Georgia,serif;line-height:1.1;letter-spacing:-.035em;font-weight:500}
+h1{font-size:clamp(44px,8vw,78px);margin:50px 0 12px}
+h2{font-size:clamp(26px,4vw,35px);margin:12px 0}
+h2 a{text-decoration:none;color:inherit}h2 a:hover{text-decoration:underline}
+p{max-width:68ch;margin:12px 0 18px}
+.intro,footer,output{color:var(--muted)}
+.filters{margin:30px 0 10px;gap:10px}
+input,select{border:1px solid var(--line);border-radius:8px;background:var(--paper);color:inherit;font:inherit;padding:12px 14px}
+input{flex:1;min-width:0;width:100%}
+header,output,.link,footer{font-size:14px}header{color:var(--accent);font-weight:650}
+time{margin-left:auto;color:var(--muted);font:13px monospace}
+article{border-top:1px solid var(--line);padding:30px 0;scroll-margin-top:12px}
+article:target{border-color:var(--focus)}
+aside{background:var(--wash);padding:15px 20px;margin:14px 0;border-left:3px solid var(--accent);font-size:16px}
+main{margin-top:20px}footer{border-top:1px solid var(--line);padding-top:20px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+@media(max-width:560px){body{padding:0 17px 40px}nav{gap:12px}nav strong{width:100%}.filters>*{flex:1 1 100%}}
+</style></head>
+<body>
+<nav><strong>Santosh Teknur</strong><a href="https://techonweekends.pages.dev/">Tech on Weekends</a><a href="https://github.com/santoshteknur">GitHub</a><a href="feed.xml">RSS</a></nav>
+<h1>Today I Learned</h1>
+<p class="intro">Short notes on building software, each with a worked example and a link to the code.</p>
+<div class="filters"><input type="search" id="q" aria-label="Search notes" placeholder="Search notes and examples"><select id="topic" aria-label="Filter by topic"><option value="">All topics</option></select></div>
+<output aria-live="polite"></output>
+<main><!--NOTES--></main>
+<footer>AI-assisted engineering notes · <a href="https://github.com/santoshteknur/santoshteknur/blob/main/releases.md">Software releases</a> · <a href="#">Back to top</a></footer>
+<script>
+const q=document.querySelector('#q'),topic=document.querySelector('#topic'),notes=[...document.querySelectorAll('article')];
+for(const t of [...new Set(notes.map(n=>n.dataset.topic))].sort())topic.add(new Option(t,t));
+function filter(){
+ let count=0;
+ const terms=q.value.trim().toLowerCase().split(/\s+/);
+ for(const n of notes){
+ n.hidden=!!(topic.value&&n.dataset.topic!==topic.value)||!terms.every(t=>n.textContent.toLowerCase().includes(t));
+ if(!n.hidden)count++;
+ }
+ document.querySelector('output').textContent=count?count+' of '+notes.length+' notes':'No matches. Clear your search or choose another topic.';
+}
+q.oninput=topic.onchange=filter;
+window.onhashchange=()=>{const n=document.getElementById(location.hash.slice(1));if(n&&n.hidden){q.value=topic.value='';filter();n.scrollIntoView()}};
+filter();
+</script></body></html>

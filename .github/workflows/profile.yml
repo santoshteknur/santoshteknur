@@ -3,29 +3,64 @@ on:
   schedule:
     - cron: '8 * * * *'
   workflow_dispatch:
+    inputs:
+      all:
+        description: Scan all public repositories
+        type: boolean
+        default: true
   push:
     branches: [main]
-    paths: ['refresh.py', '.github/workflows/profile.yml', 'README.md']
+    paths: ['refresh.py', 'notebook.py', 'notes.json', 'notebook.html', '.github/workflows/profile.yml', 'README.md']
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: public-portfolio
   cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    if: github.ref == 'refs/heads/main'
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    outputs:
+      deploy: ${{ steps.generate.outputs.deploy }}
     steps:
       - uses: actions/checkout@v6
-      - name: Read public sources
-        run: python3 refresh.py
+      - name: Refresh indexes and build public notebook
+        id: generate
         env:
           GH_TOKEN: ${{ github.token }}
-      - name: Publish changed sections only
+          FULL_SCAN: ${{ inputs.all }}
         run: |
-          git add README.md PROJECTS.md
+          if [ "$(date -u +%H)" = 03 ]; then export FULL_SCAN=true; fi
+          python3 refresh.py
+          python3 -c "import xml.etree.ElementTree as E; assert E.parse('_site/feed.xml').findall('channel/item')"
+          if [ "$GITHUB_EVENT_NAME" != "schedule" ] || ! git diff --quiet -- lab-notes.json || [ "$(date -u +%H)" = 03 ]; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish only changed indexes
+        run: |
+          git add README.md PROJECTS.md TIL.md releases.md releases.json lab-notes.json
           if git diff --cached --quiet; then echo "Already current"; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh public projects, articles and weekly labs'
+          git commit -m 'Refresh releases, articles and engineering notes'
           git push origin HEAD:main
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.generate.outputs.deploy == 'true'
+        with:
+          path: _site
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.deploy == 'true'
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: publish
