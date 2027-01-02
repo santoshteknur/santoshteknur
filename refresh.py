@@ -87,17 +87,22 @@ def render(readme):
         lessons.append(f"[{clean(title)}]({BASE}/{HUB}/tree/main/labs/{date}) · {date}")
     day, title = history[0]
     slug = re.sub("[^a-z0-9]+", "-", title.lower()).strip("-")[:65].rstrip("-")
+    link = f"**Latest project** · [{clean(title)} ↗]({BASE}/{HUB}/tree/main/labs/{day})"
     for name in (slug, slug + "-python", slug + "-example"):
         if name not in names:
             continue
         raw = f"https://raw.githubusercontent.com/{OWNER}"
         record = json.loads(get(f"{raw}/{HUB}/main/labs/{day}/meta.json"))
-        marker = json.loads(get(f"{raw}/{name}/HEAD/PROJECT.json"))
+        try:
+            marker = json.loads(get(f"{raw}/{name}/HEAD/PROJECT.json"))
+        except (ValueError, OSError):
+            print("::warning::Separate project not confirmed. Using the verified hub lab.")
+            continue
         if (marker.get("origin") == HUB and marker.get("day") == day and marker.get("title") == title
                 and record["sha256"] == marker.get("sha256")):
             link = f"**Latest project** · [{clean(title)} ↗]({BASE}/{name})"
-            readme = re.sub(r"^\*\*Latest project\*\* .*?$", lambda _:link, readme, count=1, flags=re.M)
             break
+    readme = re.sub(r"^\*\*Latest project\*\* .*?$", lambda _:link, readme, count=1, flags=re.M)
     archive = ["# Public projects", "", "Original repositories sorted by latest push. Forks are excluded.", ""]
     recent = []
     for r in repos:
@@ -120,7 +125,21 @@ def render(readme):
         ("Tech on Weekends", news, f"[More articles]({SITE}/)"),
         ("Weekly labs", "\n\n".join(lessons[:5]), f"[AI-assisted lab archive]({BASE}/{HUB}/blob/main/LABS.md)"),
     ]
-    block = START + "\n<table><tr>"
+    block = START + "\n"
+    if "dotnet-agent-budget" in names:
+        project = BASE + "/dotnet-agent-budget"
+        badge = "https://img.shields.io/github"
+        slug = OWNER + "/dotnet-agent-budget"
+        block += (
+            f"\n### [Agent Budget for .NET]({project})\n\n"
+            "Reserve tokens before concurrent AI calls share the same budget. "
+            f"[Download the package]({project}/releases/latest) · [Installation guide]({project}#install-in-a-net-8-or-later-project)\n\n"
+            f"[![Version]({badge}/v/release/{slug})]({project}/releases/latest) "
+            f"[![Package downloads]({badge}/downloads/{slug}/total)]({project}/releases) "
+            f"[![Stars]({badge}/stars/{slug}?style=flat)]({project}/stargazers) "
+            f"[![Build]({project}/actions/workflows/verify.yml/badge.svg)]({project}/actions)\n\n"
+        )
+    block += "<table><tr>"
     for heading, body, footer in columns:
         block += f'<td valign="top" width="33%">\n\n### {heading}\n\n{body}\n\n{footer}\n\n</td>'
     block += "</tr></table>\n" + END
