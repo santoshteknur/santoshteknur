@@ -7,13 +7,20 @@
 [LinkedIn](https://www.linkedin.com/in/santosh-teknur/) · [Certifications](https://github.com/santoshteknur/Certificates)
 
 <!-- portfolio starts -->
+
+### [Agent Budget for .NET](https://github.com/santoshteknur/dotnet-agent-budget)
+
+Reserve tokens before concurrent AI calls share the same budget. [Download the package](https://github.com/santoshteknur/dotnet-agent-budget/releases/latest) · [Installation guide](https://github.com/santoshteknur/dotnet-agent-budget#install-in-a-net-8-or-later-project)
+
+[![Version](https://img.shields.io/github/v/release/santoshteknur/dotnet-agent-budget)](https://github.com/santoshteknur/dotnet-agent-budget/releases/latest) [![Package downloads](https://img.shields.io/github/downloads/santoshteknur/dotnet-agent-budget/total)](https://github.com/santoshteknur/dotnet-agent-budget/releases) [![Stars](https://img.shields.io/github/stars/santoshteknur/dotnet-agent-budget?style=flat)](https://github.com/santoshteknur/dotnet-agent-budget/stargazers) [![Build](https://github.com/santoshteknur/dotnet-agent-budget/actions/workflows/verify.yml/badge.svg)](https://github.com/santoshteknur/dotnet-agent-budget/actions)
+
 <table><tr><td valign="top" width="33%">
 
 ### Recent projects
 
-[python-agent-trace-eval](https://github.com/santoshteknur/python-agent-trace-eval) · Python
-
 [dotnet-agent-budget](https://github.com/santoshteknur/dotnet-agent-budget) · C#
+
+[python-agent-trace-eval](https://github.com/santoshteknur/python-agent-trace-eval) · Python
 
 [dotnet-checkout-replay](https://github.com/santoshteknur/dotnet-checkout-replay) · TypeScript
 

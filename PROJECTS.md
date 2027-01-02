@@ -2,6 +2,7 @@
 
 Original repositories sorted by latest push. Forks are excluded.
 
+- [dotnet-agent-budget](https://github.com/santoshteknur/dotnet-agent-budget) · C# · 2027-01-02
 - [techbeyond-engineering-hub](https://github.com/santoshteknur/techbeyond-engineering-hub) · Python · 2027-01-02
 - [bounded-dead-letter-queue-simulation](https://github.com/santoshteknur/bounded-dead-letter-queue-simulation) · Resources · 2027-01-02
 - [fair-multi-tenant-work-scheduler](https://github.com/santoshteknur/fair-multi-tenant-work-scheduler) · Python · 2026-12-26
@@ -9,7 +10,6 @@ Original repositories sorted by latest push. Forks are excluded.
 - [idempotent-event-consumer](https://github.com/santoshteknur/idempotent-event-consumer) · Python · 2026-12-21
 - [sliding-window-api-rate-limiter](https://github.com/santoshteknur/sliding-window-api-rate-limiter) · Python · 2026-12-20
 - [python-agent-trace-eval](https://github.com/santoshteknur/python-agent-trace-eval) · Python · 2026-12-20
-- [dotnet-agent-budget](https://github.com/santoshteknur/dotnet-agent-budget) · C# · 2026-12-20
 - [Certificates](https://github.com/santoshteknur/Certificates) · Resources · 2026-12-20
 - [dotnet-checkout-replay](https://github.com/santoshteknur/dotnet-checkout-replay) · TypeScript · 2026-12-20
 - [langgraph-review-lab](https://github.com/santoshteknur/langgraph-review-lab) · Python · 2026-12-20
