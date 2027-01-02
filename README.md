@@ -27,6 +27,8 @@ I build tools for .NET and AI, including [Agent Budget](https://github.com/santo
 [What if a PDF gives your AI agent orders?](https://techonweekends.pages.dev/foundry-document-instructions.html)
 
 [Why did a LEFT JOIN drop customers?](https://techonweekends.pages.dev/sql-left-join-filter.html)
+
+[Why did two workers process the same message?](https://techonweekends.pages.dev/service-bus-lock.html)
 <!-- /articles -->
 
 [Tech on Weekends](https://techonweekends.pages.dev/)

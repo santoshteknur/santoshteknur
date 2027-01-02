@@ -1,0 +1,180 @@
+{
+  "ASP.Net-Core-6": {
+    "releases": [],
+    "stamp": "2023-12-12T14:23:31Z"
+  },
+  "Angular": {
+    "releases": [],
+    "stamp": "2025-07-13T07:10:13Z"
+  },
+  "Animated-Studio": {
+    "releases": [],
+    "stamp": "2020-07-26T19:24:22Z"
+  },
+  "Assign": {
+    "releases": [],
+    "stamp": "2020-05-31T07:15:09Z"
+  },
+  "Badge": {
+    "releases": [],
+    "stamp": "2023-11-27T16:55:46Z"
+  },
+  "Certificates": {
+    "releases": [],
+    "stamp": "2026-12-20T16:05:46Z"
+  },
+  "DSA-Practice": {
+    "releases": [],
+    "stamp": "2023-12-09T16:18:39Z"
+  },
+  "Daily": {
+    "releases": [],
+    "stamp": "2020-07-24T15:44:42Z"
+  },
+  "Data-structures-and-Algorithms": {
+    "releases": [],
+    "stamp": "2023-11-27T17:47:20Z"
+  },
+  "Domain-Driven-Design-": {
+    "releases": [],
+    "stamp": "2025-02-22T04:30:30Z"
+  },
+  "Dotnet_Web_Api_Core_8": {
+    "releases": [],
+    "stamp": "2025-01-18T14:09:04Z"
+  },
+  "Gold_Receipt-_WPF": {
+    "releases": [],
+    "stamp": "2025-02-21T22:41:50Z"
+  },
+  "HRM": {
+    "releases": [],
+    "stamp": "2023-09-03T11:11:01Z"
+  },
+  "HRM-MVC-Project": {
+    "releases": [],
+    "stamp": "2026-12-20T00:23:29Z"
+  },
+  "HRM-backend-project-.Net": {
+    "releases": [],
+    "stamp": "2026-12-20T00:23:29Z"
+  },
+  "Hospital-LoginRegistration-Angular": {
+    "releases": [],
+    "stamp": "2023-09-03T11:04:20Z"
+  },
+  "MVC-Attendance-Project": {
+    "releases": [],
+    "stamp": "2026-12-20T01:19:32Z"
+  },
+  "Mera-bhart": {
+    "releases": [],
+    "stamp": "2020-07-24T15:26:20Z"
+  },
+  "My-Certificates": {
+    "releases": [],
+    "stamp": "2020-09-16T07:24:09Z"
+  },
+  "RealPhone": {
+    "releases": [],
+    "stamp": "2020-07-25T11:52:03Z"
+  },
+  "Resume-site": {
+    "releases": [],
+    "stamp": "2021-08-09T15:07:53Z"
+  },
+  "Upload-file-Project": {
+    "releases": [],
+    "stamp": "2026-12-20T00:23:29Z"
+  },
+  "angular-charts": {
+    "releases": [],
+    "stamp": "2025-02-21T22:41:08Z"
+  },
+  "attendance-.net": {
+    "releases": [],
+    "stamp": "2026-12-20T01:19:33Z"
+  },
+  "azure-rag-evaluation": {
+    "releases": [
+      {
+        "date": "2027-01-02T11:01:39Z",
+        "tag": "v0.1.5",
+        "url": "https://github.com/santoshteknur/azure-rag-evaluation/releases/tag/v0.1.5"
+      }
+    ],
+    "stamp": "2027-01-02T11:01:38Z"
+  },
+  "azure-servicebus-notification-lab": {
+    "releases": [],
+    "stamp": "2026-12-19T17:45:13Z"
+  },
+  "bounded-dead-letter-queue-simulation": {
+    "releases": [],
+    "stamp": "2027-01-02T10:16:52Z"
+  },
+  "c-training": {
+    "releases": [],
+    "stamp": "2021-09-27T16:49:07Z"
+  },
+  "dotnet-agent-budget": {
+    "releases": [
+      {
+        "date": "2027-01-02T10:58:23Z",
+        "tag": "v0.1.3",
+        "url": "https://github.com/santoshteknur/dotnet-agent-budget/releases/tag/v0.1.3"
+      }
+    ],
+    "stamp": "2027-01-02T10:58:23Z"
+  },
+  "dotnet-checkout-replay": {
+    "releases": [],
+    "stamp": "2026-12-20T01:04:29Z"
+  },
+  "fair-multi-tenant-work-scheduler": {
+    "releases": [],
+    "stamp": "2026-12-26T20:47:14Z"
+  },
+  "hrm-project": {
+    "releases": [],
+    "stamp": "2021-08-09T15:22:05Z"
+  },
+  "idempotent-event-consumer": {
+    "releases": [],
+    "stamp": "2026-12-21T07:24:57Z"
+  },
+  "langgraph-review-lab": {
+    "releases": [],
+    "stamp": "2026-12-20T01:02:26Z"
+  },
+  "lru-inference-result-cache": {
+    "releases": [],
+    "stamp": "2026-12-26T17:50:56Z"
+  },
+  "mcp-csharp-tool-contracts": {
+    "releases": [
+      {
+        "date": "2027-01-02T11:01:39Z",
+        "tag": "v0.1.4",
+        "url": "https://github.com/santoshteknur/mcp-csharp-tool-contracts/releases/tag/v0.1.4"
+      }
+    ],
+    "stamp": "2027-01-02T11:01:39Z"
+  },
+  "python-agent-trace-eval": {
+    "releases": [],
+    "stamp": "2026-12-20T16:09:57Z"
+  },
+  "sliding-window-api-rate-limiter": {
+    "releases": [],
+    "stamp": "2026-12-20T17:43:39Z"
+  },
+  "techbeyond-engineering-hub": {
+    "releases": [],
+    "stamp": "2027-01-02T10:35:13Z"
+  },
+  "visit-site-home-page": {
+    "releases": [],
+    "stamp": "2021-08-09T15:11:13Z"
+  }
+}
