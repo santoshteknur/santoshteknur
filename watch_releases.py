@@ -28,11 +28,56 @@ WATCH = {
     "syncthing/syncthing": "Synchronize folders between devices",
     "home-assistant/core": "Automate smart home devices",
 }
+FOUNDRY = {
+    "microsoft/foundry-local": "Run Foundry models locally",
+    "azure-ai-projects": "Connect Python apps to Microsoft Foundry projects",
+    "azure-ai-evaluation": "Evaluate AI responses and retrieval quality",
+    "azure-search-documents": "Index documents for Azure AI Search and RAG",
+    "azure-identity": "Authenticate Azure workloads without embedded keys",
+    "microsoft/agent-framework": "Build AI agents in .NET and Python",
+    "Azure/azure-dev": "Deploy apps with the Azure Developer CLI",
+    "Azure/azure-functions-core-tools": "Run Azure Functions locally",
+    "Azure/azure-functions-dotnet-worker": "Build isolated .NET Azure Functions",
+}
+LLMS = {
+    "openai/openai-dotnet": "Call OpenAI models from C#",
+    "openai/openai-python": "Call OpenAI models from Python",
+    "openai/openai-agents-python": "Build agent workflows and trace tool calls",
+    "anthropics/anthropic-sdk-python": "Integrate Claude into Python apps",
+    "googleapis/python-genai": "Use Gemini and Vertex AI from Python",
+    "huggingface/transformers": "Load and fine-tune transformer models",
+    "vllm-project/vllm": "Serve language models on GPUs",
+    "langchain-ai/langgraph": "Build stateful agent workflows",
+    "qdrant/qdrant": "Search embeddings for RAG",
+    "modelcontextprotocol/csharp-sdk": "Connect C# apps to MCP tools",
+}
+CLOUD = {
+    "kubernetes/kubernetes": "Orchestrate container workloads",
+    "helm/helm": "Package Kubernetes deployments",
+    "hashicorp/terraform": "Provision infrastructure across cloud providers",
+    "aws/aws-cdk": "Define AWS infrastructure in code",
+    "pulumi/pulumi": "Manage cloud resources in C# or Python",
+}
+GROUPS = {"Foundry and Azure AI": FOUNDRY, "LLMs and agents": LLMS,
+          "Cloud infrastructure": CLOUD, "Other projects": WATCH.copy()}
+WATCH.update(FOUNDRY | LLMS | CLOUD)
 START, END = "<!-- upstream starts -->", "<!-- upstream ends -->"
 
 
 def fetch(repo):
     try:
+        if "/" not in repo:
+            # A package feed isolates this SDK from unrelated Azure monorepo tags.
+            with urlopen(f"https://pypi.org/pypi/{repo}/json", timeout=12) as res:
+                package = json.load(res)
+            versions = [(tuple(map(int, v.split("."))), v) for v, files in package["releases"].items()
+                        if re.fullmatch(r"[0-9]+[.][0-9]+[.][0-9]+", v) and any(not f["yanked"] for f in files)]
+            tag = max(versions)[1]
+            stamp = min(f["upload_time_iso_8601"] for f in package["releases"][tag] if not f["yanked"])
+            date = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+            if date > datetime.now(timezone.utc):
+                raise ValueError()
+            return [date.strftime("%Y-%m-%dT%H:%M:%SZ"), tag]
         req = Request(f"https://api.github.com/repos/{repo}/releases/latest",
                       headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"],
                                "User-Agent": "Santosh-Release-Watch"})
@@ -55,18 +100,24 @@ def build(rows, page):
     for name in ordered:
         stamp, tag = rows[name]
         link = f"https://github.com/{name}/releases/tag/{quote(tag, safe='/.+-')}"
+        if "/" not in name:
+            link = f"https://pypi.org/project/{name}/{tag}/"
         lines.append(f"| [{name} {tag}]({link}) | {WATCH[name]} | {stamp[:10]} |")
     header = "| Project and release notes | Use it to | Published (UTC) |\n|---|---|---|\n"
-    intro = "Stable releases from other teams, checked hourly on GitHub."
+    intro = "Stable releases from GitHub and PyPI, checked hourly."
     block = (START + "\n## Open-source releases I follow\n\n" + intro + "\n\n" + header +
-             "\n".join(lines[:5]) + "\n\n[See all tracked projects](UPSTREAM.md)\n" + END)
+             "\n".join(lines[:5]) + "\n\n[Foundry and Azure AI](UPSTREAM.md#foundry-and-azure-ai) · [LLMs and agents](UPSTREAM.md#llms-and-agents) · [Cloud](UPSTREAM.md#cloud-infrastructure) · [All projects](UPSTREAM.md)\n" + END)
     if START not in page and END not in page:
         page = page.rstrip() + "\n\n" + block + "\n"
     else:
         if page.count(START)!=1 or page.count(END)!=1 or page.index(START)>page.index(END):
             raise ValueError("Unexpected profile markers")
         page = page.split(START)[0] + block + page.split(END)[1]
-    return page, "# Open-source releases I follow\n\n" + intro + " Each link opens the maintainer’s release notes. If a check fails, the previous release stays visible.\n\n" + header + "\n".join(lines) + "\n"
+    index = "# Open-source releases I follow\n\n" + intro + " If a source is unavailable, its last verified release stays visible.\n"
+    for title, group in GROUPS.items():
+        entries = [line for repo, line in zip(ordered, lines) if repo in group]
+        index += f"\n## {title}\n\n" + header + "\n".join(entries) + "\n"
+    return page, index
 
 
 if __name__ == "__main__":
