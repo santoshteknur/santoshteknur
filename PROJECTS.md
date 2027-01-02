@@ -2,6 +2,8 @@
 
 Original repositories sorted by latest push. Forks are excluded.
 
+- [mcp-csharp-tool-contracts](https://github.com/santoshteknur/mcp-csharp-tool-contracts) · C# · 2027-01-02
+- [azure-rag-evaluation](https://github.com/santoshteknur/azure-rag-evaluation) · Python · 2027-01-02
 - [dotnet-agent-budget](https://github.com/santoshteknur/dotnet-agent-budget) · C# · 2027-01-02
 - [techbeyond-engineering-hub](https://github.com/santoshteknur/techbeyond-engineering-hub) · Python · 2027-01-02
 - [bounded-dead-letter-queue-simulation](https://github.com/santoshteknur/bounded-dead-letter-queue-simulation) · Resources · 2027-01-02
@@ -13,13 +15,11 @@ Original repositories sorted by latest push. Forks are excluded.
 - [Certificates](https://github.com/santoshteknur/Certificates) · Resources · 2026-12-20
 - [dotnet-checkout-replay](https://github.com/santoshteknur/dotnet-checkout-replay) · TypeScript · 2026-12-20
 - [langgraph-review-lab](https://github.com/santoshteknur/langgraph-review-lab) · Python · 2026-12-20
-- [azure-rag-evaluation](https://github.com/santoshteknur/azure-rag-evaluation) · Python · 2026-12-20
 - [attendance-.net](https://github.com/santoshteknur/attendance-.net) · HTML · 2026-12-20
 - [Upload-file-Project](https://github.com/santoshteknur/Upload-file-Project) · JavaScript · 2026-12-20
 - [HRM-backend-project-.Net](https://github.com/santoshteknur/HRM-backend-project-.Net) · CSS · 2026-12-20
 - [HRM-MVC-Project](https://github.com/santoshteknur/HRM-MVC-Project) · CSS · 2026-12-20
 - [MVC-Attendance-Project](https://github.com/santoshteknur/MVC-Attendance-Project) · HTML · 2026-12-20
-- [mcp-csharp-tool-contracts](https://github.com/santoshteknur/mcp-csharp-tool-contracts) · C# · 2026-12-19
 - [azure-servicebus-notification-lab](https://github.com/santoshteknur/azure-servicebus-notification-lab) · C# · 2026-12-19
 - [Angular](https://github.com/santoshteknur/Angular) · HTML · 2025-07-13
 - [Domain-Driven-Design-](https://github.com/santoshteknur/Domain-Driven-Design-) · C# · 2025-02-22

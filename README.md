@@ -8,25 +8,27 @@
 
 <!-- portfolio starts -->
 
-### [Agent Budget for .NET](https://github.com/santoshteknur/dotnet-agent-budget)
+### Installable tools
 
-Reserve tokens before concurrent AI calls share the same budget. [Download the package](https://github.com/santoshteknur/dotnet-agent-budget/releases/latest) · [Installation guide](https://github.com/santoshteknur/dotnet-agent-budget#install-in-a-net-8-or-later-project)
-
-[![Version](https://img.shields.io/github/v/release/santoshteknur/dotnet-agent-budget)](https://github.com/santoshteknur/dotnet-agent-budget/releases/latest) [![Package downloads](https://img.shields.io/github/downloads/santoshteknur/dotnet-agent-budget/total)](https://github.com/santoshteknur/dotnet-agent-budget/releases) [![Stars](https://img.shields.io/github/stars/santoshteknur/dotnet-agent-budget?style=flat)](https://github.com/santoshteknur/dotnet-agent-budget/stargazers) [![Build](https://github.com/santoshteknur/dotnet-agent-budget/actions/workflows/verify.yml/badge.svg)](https://github.com/santoshteknur/dotnet-agent-budget/actions)
+| Package | What it does | GitHub release | Downloads | Stars |
+|---|---|---|---|---|
+| [Agent Budget · .NET](https://github.com/santoshteknur/dotnet-agent-budget) | Share a token limit across concurrent AI calls. | [![Latest release](https://img.shields.io/github/v/release/santoshteknur/dotnet-agent-budget)](https://github.com/santoshteknur/dotnet-agent-budget/releases/latest) | [![Release downloads](https://img.shields.io/github/downloads/santoshteknur/dotnet-agent-budget/total)](https://github.com/santoshteknur/dotnet-agent-budget/releases) | [![Stars](https://img.shields.io/github/stars/santoshteknur/dotnet-agent-budget?style=flat)](https://github.com/santoshteknur/dotnet-agent-budget/stargazers) |
+| [MCP Contracts · .NET](https://github.com/santoshteknur/mcp-csharp-tool-contracts) | Check whether an MCP result contains displayable text. | [![Latest release](https://img.shields.io/github/v/release/santoshteknur/mcp-csharp-tool-contracts)](https://github.com/santoshteknur/mcp-csharp-tool-contracts/releases/latest) | [![Release downloads](https://img.shields.io/github/downloads/santoshteknur/mcp-csharp-tool-contracts/total)](https://github.com/santoshteknur/mcp-csharp-tool-contracts/releases) | [![Stars](https://img.shields.io/github/stars/santoshteknur/mcp-csharp-tool-contracts?style=flat)](https://github.com/santoshteknur/mcp-csharp-tool-contracts/stargazers) |
+| [RAG Evaluator · Python](https://github.com/santoshteknur/azure-rag-evaluation) | Check answers and citations against local policy examples. | [![Latest release](https://img.shields.io/github/v/release/santoshteknur/azure-rag-evaluation)](https://github.com/santoshteknur/azure-rag-evaluation/releases/latest) | [![Release downloads](https://img.shields.io/github/downloads/santoshteknur/azure-rag-evaluation/total)](https://github.com/santoshteknur/azure-rag-evaluation/releases) | [![Stars](https://img.shields.io/github/stars/santoshteknur/azure-rag-evaluation?style=flat)](https://github.com/santoshteknur/azure-rag-evaluation/stargazers) |
 
 <table><tr><td valign="top" width="33%">
 
 ### Recent projects
+
+[mcp-csharp-tool-contracts](https://github.com/santoshteknur/mcp-csharp-tool-contracts) · C#
+
+[azure-rag-evaluation](https://github.com/santoshteknur/azure-rag-evaluation) · Python
 
 [dotnet-agent-budget](https://github.com/santoshteknur/dotnet-agent-budget) · C#
 
 [python-agent-trace-eval](https://github.com/santoshteknur/python-agent-trace-eval) · Python
 
 [dotnet-checkout-replay](https://github.com/santoshteknur/dotnet-checkout-replay) · TypeScript
-
-[langgraph-review-lab](https://github.com/santoshteknur/langgraph-review-lab) · Python
-
-[azure-rag-evaluation](https://github.com/santoshteknur/azure-rag-evaluation) · Python
 
 [All projects](PROJECTS.md)
 
