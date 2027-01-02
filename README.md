@@ -1,5 +1,7 @@
 I build tools for .NET and AI, including [Agent Budget](https://github.com/santoshteknur/dotnet-agent-budget) and [MCP Contracts](https://github.com/santoshteknur/mcp-csharp-tool-contracts). I write about C#, Azure and software design at [Tech on Weekends](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/).
 
+*The portfolio, daily recommendations and third-party release index are maintained by GitHub Actions on my behalf. Automated commits are labeled and recorded only when the published content changes.*
+
 <!-- portfolio starts -->
 <table><tr><td valign="top" width="33%">
 
