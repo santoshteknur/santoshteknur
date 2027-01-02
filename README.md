@@ -55,3 +55,19 @@ I build tools for .NET and AI, including [Agent Budget](https://github.com/santo
 **Latest project** · [Bounded dead-letter queue simulation ↗](https://github.com/santoshteknur/bounded-dead-letter-queue-simulation)
 
 [All projects](PROJECTS.md) · [Weekly labs](https://github.com/santoshteknur/techbeyond-engineering-hub/blob/main/LABS.md) · [LinkedIn](https://www.linkedin.com/in/santosh-teknur/) · [Certifications](https://github.com/santoshteknur/Certificates)
+
+<!-- upstream starts -->
+## Open-source releases I follow
+
+Stable releases from other teams, checked hourly on GitHub.
+
+| Project and release notes | Use it to | Published (UTC) |
+|---|---|---|
+| [home-assistant/core 2026.12.4](https://github.com/home-assistant/core/releases/tag/2026.12.4) | Automate smart home devices | 2026-12-28 |
+| [ollama/ollama v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) | Run language models locally | 2026-12-24 |
+| [immich-app/immich v4.0.1](https://github.com/immich-app/immich/releases/tag/v4.0.1) | Back up photos on your own server | 2026-12-21 |
+| [open-webui/open-webui v0.14.3](https://github.com/open-webui/open-webui/releases/tag/v0.14.3) | Chat with models in a browser | 2026-12-18 |
+| [microsoft/playwright v1.66.1](https://github.com/microsoft/playwright/releases/tag/v1.66.1) | Test browser workflows | 2026-12-18 |
+
+[See all tracked projects](UPSTREAM.md)
+<!-- upstream ends -->

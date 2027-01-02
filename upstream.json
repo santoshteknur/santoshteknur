@@ -1,0 +1,74 @@
+{
+  "Azure/azure-cli": [
+    "2026-12-07T22:59:46Z",
+    "azure-cli-2.94.1"
+  ],
+  "Azure/bicep": [
+    "2026-12-15T20:17:23Z",
+    "v0.50.24"
+  ],
+  "BurntSushi/ripgrep": [
+    "2026-11-22T22:59:48Z",
+    "16.0.0"
+  ],
+  "angular/angular": [
+    "2026-12-16T23:49:29Z",
+    "v22.3.4"
+  ],
+  "astral-sh/uv": [
+    "2026-12-17T22:59:47Z",
+    "0.14.0"
+  ],
+  "dotnet/aspnetcore": [
+    "2026-12-08T23:40:40Z",
+    "v10.0.16"
+  ],
+  "dotnet/efcore": [
+    "2026-12-08T23:45:15Z",
+    "v10.0.16"
+  ],
+  "dotnet/runtime": [
+    "2026-12-08T23:45:18Z",
+    "v10.0.16"
+  ],
+  "home-assistant/core": [
+    "2026-12-28T19:50:05Z",
+    "2026.12.4"
+  ],
+  "immich-app/immich": [
+    "2026-12-21T18:21:58Z",
+    "v4.0.1"
+  ],
+  "jellyfin/jellyfin": [
+    "2026-10-26T21:30:17Z",
+    "v12.4"
+  ],
+  "microsoft/azure-pipelines-agent": [
+    "2026-10-30T11:09:58Z",
+    "v5.282.0"
+  ],
+  "microsoft/playwright": [
+    "2026-12-18T00:10:29Z",
+    "v1.66.1"
+  ],
+  "microsoft/semantic-kernel": [
+    "2026-12-08T15:20:01Z",
+    "python-1.48.0"
+  ],
+  "ollama/ollama": [
+    "2026-12-24T04:43:37Z",
+    "v0.40.26"
+  ],
+  "open-webui/open-webui": [
+    "2026-12-18T17:17:32Z",
+    "v0.14.3"
+  ],
+  "run-llama/llama_index": [
+    "2026-11-13T22:38:15Z",
+    "v0.14.26"
+  ],
+  "syncthing/syncthing": [
+    "2026-12-08T10:17:33Z",
+    "v2.2.0"
+  ]
+}
