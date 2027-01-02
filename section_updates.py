@@ -36,6 +36,9 @@ def rss(source,now):
             link=x.findtext("link","").split("?")[0].split("#")[0]
             title=" ".join(html.unescape(x.findtext("title","")).split())
             if urlsplit(link).hostname not in {host, "www."+host, host.removeprefix("www.")} or not valid(link) or not 5<len(title)<120 or not timedelta(0)<=now-stamp<=timedelta(days=14):continue
+            # Exclude consumer promotions and generic annual roundups.
+            if re.search(r"resolutions|biggest announcements|holiday gift|year in review|shopping",title,re.I):continue
+            if brand in AI and not re.search(r"AI|model|agent|LLM|Gemini|Claude|GPT|reasoning|inference|tool|SDK|evaluation|API|research",title,re.I):continue
             group="AI & MCP" if brand in AI else "Tech Radar"
             rows.append((stamp,group,title,f"{brand} · Source published {stamp.date()}. Read the original announcement for availability, compatibility and prerequisites.",link))
         except (TypeError,ValueError,OverflowError):continue
@@ -66,7 +69,9 @@ def compose(now,history,previous,upstream,fetch_rss=rss,verify=read):
         added=0
         for stamp,kind,title,detail,link in sorted(stories,reverse=True):
             if kind!=group and group!="Article recommendations":continue
-            if group=="Article recommendations":detail="Recommended technical reading. "+detail
+            if group=="Article recommendations":
+                if not re.search(r"\.NET|Azure|Python|GitHub|Cloudflare|AWS|Google Cloud|SDK|developer|agent|model|architecture|API|security",detail+" "+title,re.I):continue
+                detail="Recommended technical reading. "+detail
             if add(group,title,detail,link,True):added+=1
             if added>=(1 if group=="Article recommendations" else 2):break
     releases=[]
@@ -89,13 +94,27 @@ def compose(now,history,previous,upstream,fetch_rss=rss,verify=read):
 if __name__=="__main__":
     now=datetime.now(IST)
     history=json.loads(PATH.read_text()) if PATH.exists() else []
+    initial=history
+    # Correct two editorial selections that were general-interest roundups.
+    history=[r for r in history if not re.search(r"resolutions with Search|biggest announcements in 2026",r[1],re.I)]
     # Include existing daily feed to avoid re-publishing the same source.
     previous=json.loads(Path("daily-picks.json").read_text()) if Path("daily-picks.json").exists() else []
     try:previous+=json.loads(read(JOURNAL+"/updates.json"))
     except (OSError,ValueError):pass
     upstream=json.loads(Path("upstream.json").read_text())
     rows,fresh=compose(now,history,previous,upstream)
-    if fresh:
+    if rows!=initial:
         PATH.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n")
         print("New section rows:", {g:sum(r[0]==g for r in fresh) for g in sorted({r[0] for r in fresh})})
-    else:print("No new qualifying content; preserving archive.")
+    if rows:
+        page=Path("README.md")
+        before=page.read_text()
+        latest=rows[0][4]
+        groups=len({r[0] for r in rows if r[4]==latest})
+        line=f"**Website updates** · {groups} sections updated on {latest} · [Explore the journal]({JOURNAL}/#history)"
+        if "**Website updates**" in before:
+            after=re.sub(r"^\*\*Website updates\*\*.*$",lambda _:line,before,flags=re.M)
+        else:
+            after=before.replace("**Daily pick**",line+"\n\n**Daily pick**",1)
+        if before!=after:page.write_text(after)
+    if not fresh:print("No new qualifying content; preserving archive.")

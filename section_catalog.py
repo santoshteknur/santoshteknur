@@ -31,6 +31,7 @@ CATALOG = {
 ],
 "Learning Resources": [
 ("Practice building an ASP.NET Core API", "Work through the tutorial and implement a second endpoint with validation and appropriate status codes.", "https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-web-api"),
+("Explore Angular components with hands-on guidance", "Create a component with a typed input and an output event; test the component with a parent.", "https://angular.dev/guide/components"),
 ("Learn Python with runnable examples", "Use the official tutorial to practice functions and exceptions; write a small input parser.", "https://docs.python.org/3/tutorial/"),
 ("Explore Azure Architecture Center guidance", "Pick a workload and identify its availability, security and observability requirements.", "https://learn.microsoft.com/en-us/azure/architecture/"),
 ],

@@ -24,7 +24,7 @@ jobs:
       - name: Publish only changed feed
         run: |
           if [ ! -f section-updates.json ]; then echo 'No content yet'; exit 0; fi
-          git add section-updates.json
+          git add section-updates.json README.md
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
