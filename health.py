@@ -4,7 +4,7 @@ from zoneinfo import ZoneInfo
 import json
 from pathlib import Path
 import re
-from refresh import OWNER, BASE, HUB, articles, get, labs
+from refresh import TOOLS, OWNER, BASE, HUB, articles, get, labs
 
 now = datetime.now(ZoneInfo("Asia/Kolkata"))
 today = now.date()
@@ -47,12 +47,11 @@ def weekly():
     raise RuntimeError("Check separate project publisher and PROJECT_REPO_TOKEN")
 
 
-def package():
-    repo = "dotnet-agent-budget"
+def package(repo):
     release = json.loads(get(f"https://api.github.com/repos/{OWNER}/{repo}/releases/latest"))
     tag = release["tag_name"]
     assert re.fullmatch(r"v[0-9]+\.[0-9]+\.[0-9]+", tag)
-    filename = "SantoshTeknur.AgentBudget." + tag[1:] + ".nupkg"
+    filename = TOOLS[repo][2].format(version=tag[1:])
     url = f"{BASE}/{repo}/releases/download/{tag}/{filename}"
     asset = next(a for a in release["assets"] if a["browser_download_url"] == url)
     digest = asset["digest"].removeprefix("sha256:")
@@ -62,7 +61,8 @@ def package():
 
 if __name__ == "__main__":
     check("Weekly lab, repository marker and profile link", weekly)
-    check("Agent Budget release and SHA-256", package)
+    for repo in TOOLS:
+        check(repo + " release and SHA-256", lambda: package(repo))
     check("Tech on Weekends public article feed", articles)
     if errors:
         raise SystemExit("Review GitHub Actions: " + ", ".join(errors))

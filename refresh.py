@@ -10,6 +10,11 @@ from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
 OWNER = "santoshteknur"
+TOOLS = {
+    "dotnet-agent-budget": ("Agent Budget · .NET", "Share a token limit across concurrent AI calls.", "SantoshTeknur.AgentBudget.{version}.nupkg"),
+    "mcp-csharp-tool-contracts": ("MCP Contracts · .NET", "Check whether an MCP result contains displayable text.", "SantoshTeknur.McpContracts.{version}.nupkg"),
+    "azure-rag-evaluation": ("RAG Evaluator · Python", "Check answers and citations against local policy examples.", "santoshteknur_rag_eval-{version}-py3-none-any.whl"),
+}
 HUB = "techbeyond-engineering-hub"
 BASE = f"https://github.com/{OWNER}"
 SITE = "https://techonweekends.pages.dev"
@@ -126,19 +131,21 @@ def render(readme):
         ("Weekly labs", "\n\n".join(lessons[:5]), f"[AI-assisted lab archive]({BASE}/{HUB}/blob/main/LABS.md)"),
     ]
     block = START + "\n"
-    if "dotnet-agent-budget" in names:
-        project = BASE + "/dotnet-agent-budget"
+    block += "\n### Installable tools\n\n"
+    block += "| Package | What it does | GitHub release | Downloads | Stars |\n|---|---|---|---|---|\n"
+    for name, (tool, purpose, _) in TOOLS.items():
+        if name not in names:
+            continue
+        project = f"{BASE}/{name}"
         badge = "https://img.shields.io/github"
-        slug = OWNER + "/dotnet-agent-budget"
+        slug = f"{OWNER}/{name}"
         block += (
-            f"\n### [Agent Budget for .NET]({project})\n\n"
-            "Reserve tokens before concurrent AI calls share the same budget. "
-            f"[Download the package]({project}/releases/latest) · [Installation guide]({project}#install-in-a-net-8-or-later-project)\n\n"
-            f"[![Version]({badge}/v/release/{slug})]({project}/releases/latest) "
-            f"[![Package downloads]({badge}/downloads/{slug}/total)]({project}/releases) "
-            f"[![Stars]({badge}/stars/{slug}?style=flat)]({project}/stargazers) "
-            f"[![Build]({project}/actions/workflows/verify.yml/badge.svg)]({project}/actions)\n\n"
+            f"| [{tool}]({project}) | {purpose} "
+            f"| [![Latest release]({badge}/v/release/{slug})]({project}/releases/latest) "
+            f"| [![Release downloads]({badge}/downloads/{slug}/total)]({project}/releases) "
+            f"| [![Stars]({badge}/stars/{slug}?style=flat)]({project}/stargazers) |\n"
         )
+    block += "\n"
     block += "<table><tr>"
     for heading, body, footer in columns:
         block += f'<td valign="top" width="33%">\n\n### {heading}\n\n{body}\n\n{footer}\n\n</td>'
