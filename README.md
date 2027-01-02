@@ -1,4 +1,4 @@
-I build tools for .NET and AI, including [Agent Budget](https://github.com/santoshteknur/dotnet-agent-budget) and [MCP Contracts](https://github.com/santoshteknur/mcp-csharp-tool-contracts). I write about C#, Azure and software design at [Tech on Weekends](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/).
+I build tools for .NET and AI, including [Agent Budget](https://github.com/santoshteknur/dotnet-agent-budget) and [MCP Contracts](https://github.com/santoshteknur/mcp-csharp-tool-contracts). I write about C#, Azure and software design at [Tech on Weekends](https://techonweekends.pages.dev/).
 
 *The portfolio, daily recommendations and third-party release index are maintained by GitHub Actions on my behalf. Automated commits are labeled and recorded only when the published content changes.*
 
@@ -20,16 +20,16 @@ I build tools for .NET and AI, including [Agent Budget](https://github.com/santo
 ### On my blog
 
 <!-- articles -->
-[When parallel requests still feel slow](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/week-2027-01-02.html)
+[When parallel requests still feel slow](https://techonweekends.pages.dev/week-2027-01-02.html)
 
-[Keep private files out of Azure AI answers](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/week-2026-12-28.html)
+[Keep private files out of Azure AI answers](https://techonweekends.pages.dev/week-2026-12-28.html)
 
-[How a circuit breaker protects a queue](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/week-2026-12-26.html)
+[How a circuit breaker protects a queue](https://techonweekends.pages.dev/week-2026-12-26.html)
 
-[Four tests passed. Why did the worker send a fourth notification?](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/week-2026-12-21.html)
+[Four tests passed. Why did the worker send a fourth notification?](https://techonweekends.pages.dev/week-2026-12-21.html)
 <!-- /articles -->
 
-[Tech on Weekends](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/)
+[Tech on Weekends](https://techonweekends.pages.dev/)
 
 </td><td valign="top" width="33%">
 
@@ -52,9 +52,9 @@ I build tools for .NET and AI, including [Agent Budget](https://github.com/santo
 </td></tr></table>
 <!-- portfolio ends -->
 
-**Website updates** · 12 sections updated on 2027-01-03 · [Explore the journal](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/#history)
+**Website updates** · 12 sections updated on 2027-01-03 · [Explore Tech on Weekends](https://techonweekends.pages.dev/#history)
 
-**Daily pick** · [Keep slow exports from blocking checkout](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) · 2027-01-02 · [Tech on Weekends](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/)
+**Daily pick** · [Keep slow exports from blocking checkout](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) · 2027-01-02 · [Tech on Weekends](https://techonweekends.pages.dev/)
 
 **Latest project** · [Bounded dead-letter queue simulation ↗](https://github.com/santoshteknur/bounded-dead-letter-queue-simulation)
 

@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, quote
 from xml.etree import ElementTree
 import json, re, html
-from daily_pick import read, IST, JOURNAL, FEEDS
+from daily_pick import read, IST, JOURNAL, SITE, FEEDS
 from section_catalog import CATALOG
 from watch_releases import WATCH, GROUPS
 
@@ -111,7 +111,7 @@ if __name__=="__main__":
         before=page.read_text()
         latest=rows[0][4]
         groups=len({r[0] for r in rows if r[4]==latest})
-        line=f"**Website updates** · {groups} sections updated on {latest} · [Explore the journal]({JOURNAL}/#history)"
+        line=f"**Website updates** · {groups} sections updated on {latest} · [Explore Tech on Weekends]({SITE}/#history)"
         if "**Website updates**" in before:
             after=re.sub(r"^\*\*Website updates\*\*.*$",lambda _:line,before,flags=re.M)
         else:

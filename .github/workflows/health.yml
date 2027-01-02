@@ -1,7 +1,7 @@
 name: Check portfolio health
 on:
   schedule:
-    - cron: '41 1 * * *'
+    - cron: '41 1,4,7,10,13,16,19,22 * * *'
   workflow_dispatch:
   push:
     branches: [main]
