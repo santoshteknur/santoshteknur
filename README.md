@@ -1,4 +1,4 @@
-I build tools for .NET and AI, including [Agent Budget](https://github.com/santoshteknur/dotnet-agent-budget) and [MCP Contracts](https://github.com/santoshteknur/mcp-csharp-tool-contracts). I write about C#, Azure and software design at [Tech on Weekends](https://techonweekends.pages.dev/).
+I build tools for .NET and AI, including [Agent Budget](https://github.com/santoshteknur/dotnet-agent-budget) and [MCP Contracts](https://github.com/santoshteknur/mcp-csharp-tool-contracts). I write about C#, Azure and software design at [Tech on Weekends](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/).
 
 <!-- portfolio starts -->
 <table><tr><td valign="top" width="33%">
@@ -18,20 +18,20 @@ I build tools for .NET and AI, including [Agent Budget](https://github.com/santo
 ### On my blog
 
 <!-- articles -->
-[When parallel requests still feel slow](https://techonweekends.pages.dev/week-2027-01-02.html)
+[When parallel requests still feel slow](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/week-2027-01-02.html)
 
-[Why does Azure OpenAI return 429 below quota?](https://techonweekends.pages.dev/azure-openai-429.html)
+[Why does Azure OpenAI return 429 below quota?](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/azure-openai-429.html)
 
-[Why does Task.WhenAll fail with EF Core?](https://techonweekends.pages.dev/ef-parallel-queries.html)
+[Why does Task.WhenAll fail with EF Core?](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/ef-parallel-queries.html)
 
-[What if a PDF gives your AI agent orders?](https://techonweekends.pages.dev/foundry-document-instructions.html)
+[What if a PDF gives your AI agent orders?](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/foundry-document-instructions.html)
 
-[Why did a LEFT JOIN drop customers?](https://techonweekends.pages.dev/sql-left-join-filter.html)
+[Why did a LEFT JOIN drop customers?](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/sql-left-join-filter.html)
 
-[Why did two workers process the same message?](https://techonweekends.pages.dev/service-bus-lock.html)
+[Why did two workers process the same message?](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/service-bus-lock.html)
 <!-- /articles -->
 
-[Tech on Weekends](https://techonweekends.pages.dev/)
+[Tech on Weekends](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/)
 
 </td><td valign="top" width="33%">
 
@@ -54,7 +54,7 @@ I build tools for .NET and AI, including [Agent Budget](https://github.com/santo
 </td></tr></table>
 <!-- portfolio ends -->
 
-**Daily pick** · [Keep slow exports from blocking checkout](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) · 2027-01-02 · [Tech on Weekends](https://techonweekends.pages.dev/)
+**Daily pick** · [Keep slow exports from blocking checkout](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) · 2027-01-02 · [Tech on Weekends](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/)
 
 **Latest project** · [Bounded dead-letter queue simulation ↗](https://github.com/santoshteknur/bounded-dead-letter-queue-simulation)
 

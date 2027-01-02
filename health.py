@@ -67,8 +67,9 @@ def dashboard():
     assert row in json.loads(read(JOURNAL + "/updates.json"))
     print("Profile and journal match", row[4])
     page = read(SITE + "/").decode()
-    state = json.loads(read(SITE + "/api/health"))
-    print("Reader health", state.get("daily"), state.get("publication", {}).get("latestDaily"), "link present", row[3] in page)
+    assert SITE == JOURNAL
+    assert SITE + "/" in Path("README.md").read_text()
+    print("Journal dashboard", row[4], "link present", row[3] in page)
     assert row[3] in page or row[1] in page, "Public homepage missing pick"
 
 
@@ -77,6 +78,6 @@ if __name__ == "__main__":
     check("Weekly lab, repository marker and profile link", weekly)
     for repo in TOOLS:
         check(repo + " release and SHA-256", lambda: package(repo))
-    check("Tech on Weekends public article feed", articles)
+    check("Tech on Weekends journal articles", articles)
     if errors:
         raise SystemExit("Review GitHub Actions: " + ", ".join(errors))

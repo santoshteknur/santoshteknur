@@ -7,8 +7,6 @@ from pathlib import Path
 import re
 import time
 from urllib.request import Request, urlopen
-from urllib.parse import urlsplit
-from xml.etree import ElementTree
 
 OWNER = "santoshteknur"
 TOOLS = {
@@ -18,7 +16,7 @@ TOOLS = {
 }
 HUB = "techbeyond-engineering-hub"
 BASE = f"https://github.com/{OWNER}"
-SITE = "https://techonweekends.pages.dev"
+SITE = "https://tech-on-weekends-journal.daringblanket128.chatgpt.site"
 START = "<!-- portfolio starts -->"
 END = "<!-- portfolio ends -->"
 
@@ -59,16 +57,20 @@ def projects():
 
 
 def articles():
-    xml = ElementTree.fromstring(get(SITE + "/feed.xml"))
+    # Use the journal's displayed editions. Its RSS endpoint redirects elsewhere.
+    page = get(SITE + "/").decode()
+    match = re.search(r'<script id="data" type="application/json">(.*?)</script>', page, re.S)
+    if not match:
+        raise ValueError("Missing journal dashboard")
     rows = {}
-    for item in xml.findall("./channel/item"):
-        link = item.findtext("link", "").strip()
-        title = item.findtext("title", "").strip()
-        if title and link.startswith(SITE + "/") and re.fullmatch(r"/[A-Za-z0-9_./-]+", urlsplit(link).path) and link == SITE + urlsplit(link).path:
-            rows[link] = f"[{clean(title)}]({link})"
+    for item in json.loads(match[1])["editions"]:
+        day = item.get("date", "")
+        title = item.get("title", "").strip()
+        if title and re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
+            rows[day] = f"[{clean(title)}]({SITE}/week-{day}.html)"
     if not rows:
-        raise ValueError("Empty feed")
-    return list(rows.values())[:6]
+        raise ValueError("No published journal editions")
+    return [rows[day] for day in sorted(rows, reverse=True)[:6]]
 
 
 def labs():
@@ -170,7 +172,7 @@ def render(readme):
     try:
         posts = articles()
         news = "<!-- articles -->\n" + "\n\n".join(posts) + "\n<!-- /articles -->"
-    except (OSError, ValueError, ElementTree.ParseError):
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
         print("::warning::Article feed unavailable. Keeping previous article links.")
         previous = re.search(r"<!-- articles -->.*?<!-- /articles -->", readme, re.S)
         news = previous[0] if previous else f"[Browse articles]({SITE}/)"

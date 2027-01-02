@@ -11,7 +11,7 @@ import html, json, re
 IST = ZoneInfo("Asia/Kolkata")
 HISTORY = Path("daily-picks.json")
 JOURNAL = "https://tech-on-weekends-journal.daringblanket128.chatgpt.site"
-SITE = "https://techonweekends.pages.dev"
+SITE = JOURNAL
 FEEDS = [
     ("GitHub", "https://github.blog/changelog/feed/", "github.blog"),
     (".NET", "https://devblogs.microsoft.com/dotnet/feed/", "devblogs.microsoft.com"),
