@@ -1,5 +1,77 @@
 [
   [
+    "Learning Resources",
+    "Explore Angular components with hands-on guidance",
+    "Create a component with a typed input and an output event; test the component with a parent.",
+    "https://angular.dev/guide/components",
+    "2027-01-03",
+    "00:35"
+  ],
+  [
+    "Tech Radar",
+    "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+    "Cloudflare · Source published 2026-12-24. Read the original announcement for availability, compatibility and prerequisites.",
+    "https://blog.cloudflare.com/tepd-disaggregation/",
+    "2027-01-03",
+    "00:35"
+  ],
+  [
+    "Tech Radar",
+    "Introducing Autonomous WAF: The attack is in the pattern",
+    "Cloudflare · Source published 2026-12-23. Read the original announcement for availability, compatibility and prerequisites.",
+    "https://blog.cloudflare.com/autonomous-waf/",
+    "2027-01-03",
+    "00:35"
+  ],
+  [
+    "AI & MCP",
+    "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "OpenAI · Source published 2026-12-23. Read the original announcement for availability, compatibility and prerequisites.",
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "2027-01-03",
+    "00:35"
+  ],
+  [
+    "AI & MCP",
+    "An update on OpenAI’s approach to safety cases",
+    "OpenAI · Source published 2026-12-22. Read the original announcement for availability, compatibility and prerequisites.",
+    "https://openai.com/index/openai-safety-cases-update",
+    "2027-01-03",
+    "00:35"
+  ],
+  [
+    "Article recommendations",
+    "How we built UDP flood protection for Cloudflare Realtime",
+    "Recommended technical reading. Cloudflare · Source published 2026-12-22. Read the original announcement for availability, compatibility and prerequisites.",
+    "https://blog.cloudflare.com/dos-protection-stun-turn/",
+    "2027-01-03",
+    "00:35"
+  ],
+  [
+    "GitHub Discovery",
+    "home-assistant/core 2026.12.4",
+    "Automate smart home devices. Stable release published 2026-12-29; open the maintainer's notes for changes.",
+    "https://github.com/home-assistant/core/releases/tag/2026.12.4",
+    "2027-01-03",
+    "00:35"
+  ],
+  [
+    "GitHub Discovery",
+    "vllm-project/vllm v0.36.0",
+    "Serve language models on GPUs. Stable release published 2026-12-25; open the maintainer's notes for changes.",
+    "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "2027-01-03",
+    "00:35"
+  ],
+  [
+    "GitHub Discovery",
+    "openai/openai-agents-python v0.30.0",
+    "Build agent workflows and trace tool calls. Stable release published 2026-12-24; open the maintainer's notes for changes.",
+    "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+    "2027-01-03",
+    "00:35"
+  ],
+  [
     "Interview Prep",
     "What is the difference between an interface and an abstract class?",
     "An interface describes a contract; an abstract class can share state and implementation. In C#, try an IPaymentProcessor contract and an abstract processor with shared validation. When would composition be preferable?",
@@ -76,22 +148,6 @@
     "The latest AI news we announced in December 2026",
     "Google AI · Source published 2026-12-29. Read the original announcement for availability, compatibility and prerequisites.",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-    "2027-01-03",
-    "00:33"
-  ],
-  [
-    "AI & MCP",
-    "60 of our biggest announcements in 2026",
-    "Google AI · Source published 2026-12-29. Read the original announcement for availability, compatibility and prerequisites.",
-    "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-    "2027-01-03",
-    "00:33"
-  ],
-  [
-    "Article recommendations",
-    "6 ways to stick to your 2027 resolutions with Search",
-    "Recommended technical reading. Google AI · Source published 2026-12-28. Read the original announcement for availability, compatibility and prerequisites.",
-    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
     "2027-01-03",
     "00:33"
   ],

@@ -52,6 +52,8 @@ I build tools for .NET and AI, including [Agent Budget](https://github.com/santo
 </td></tr></table>
 <!-- portfolio ends -->
 
+**Website updates** · 12 sections updated on 2027-01-03 · [Explore the journal](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/#history)
+
 **Daily pick** · [Keep slow exports from blocking checkout](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) · 2027-01-02 · [Tech on Weekends](https://tech-on-weekends-journal.daringblanket128.chatgpt.site/)
 
 **Latest project** · [Bounded dead-letter queue simulation ↗](https://github.com/santoshteknur/bounded-dead-letter-queue-simulation)
