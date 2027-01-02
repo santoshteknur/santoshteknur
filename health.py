@@ -59,7 +59,21 @@ def package(repo):
     assert digest + "  " + filename in release["body"]
 
 
+def dashboard():
+    from daily_pick import HISTORY, JOURNAL, SITE, read
+    row = json.loads(HISTORY.read_text())[0]
+    assert row[4] == today.isoformat(), "Missing today's pick"
+    assert row[3] in Path("README.md").read_text()
+    assert row in json.loads(read(JOURNAL + "/updates.json"))
+    print("Profile and journal match", row[4])
+    page = read(SITE + "/").decode()
+    state = json.loads(read(SITE + "/api/health"))
+    print("Reader health", state.get("daily"), state.get("publication", {}).get("latestDaily"), "link present", row[3] in page)
+    assert row[3] in page or row[1] in page, "Public homepage missing pick"
+
+
 if __name__ == "__main__":
+    check("Daily pick on profile, journal and public homepage", dashboard)
     check("Weekly lab, repository marker and profile link", weekly)
     for repo in TOOLS:
         check(repo + " release and SHA-256", lambda: package(repo))
